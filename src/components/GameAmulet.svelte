@@ -5,11 +5,9 @@
 	import { getContext } from 'svelte';
 
 	const gameState: GameStateStore = getContext('gameState');
-
-	$: console.log($gameState.gameStage);
 </script>
 
-<div class="relative w-96 h-96 flex justify-center items-center">
+<div class="relative flex h-96 w-96 items-center justify-center">
 	<GameAmuletObject length={200} on:buyAmulet />
 	<GameAmuletRefuse isShown={$gameState.gameStage === 'AmuletDecision'} on:refuseAmulet />
 </div>

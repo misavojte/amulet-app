@@ -4,20 +4,20 @@
 		"description": "Witaj w eksperymencie Amulet. W tej grze będziesz musiał(a) podjąć decyzję, w której z dwóch skrzyń znajduje się skarb. Zdobywaj punkty i odkryj, jaki styl myślenia dominuje w Twoim życiu.",
 		"load": "Ładowanie..."
 	},
-    "box": {
-        "whichBox" : "W którym pudełku jest skarb? Wybierz ostrożnie!",
-        "won" : "Skarb! Zdobywasz {score} punktów! Właściwy wybór.",
-        "lost" : "Puste pudełko. Spróbuj ponownie...",
-        "whichBoxFirstRound" : "Witamy w rundzie treningowej. Twoim zadaniem jest znaleźć skrzynię ze skarbem.",
-        "wonFirstRound" : "Skarb znaleziony! W prawdziwej rundzie zdobył(a) byś {score} punktów."
-    },
+	"box": {
+		"whichBox": "W którym pudełku jest skarb? Wybierz ostrożnie!",
+		"won": "Skarb! Zdobywasz {score} punktów! Właściwy wybór.",
+		"lost": "Puste pudełko. Spróbuj ponownie...",
+		"whichBoxFirstRound": "Witamy w rundzie treningowej. Twoim zadaniem jest znaleźć skrzynię ze skarbem.",
+		"wonFirstRound": "Skarb znaleziony! W prawdziwej rundzie zdobył(a) byś {score} punktów."
+	},
 	"rules": {
-		"1" : "Twoim celem jest zdobycie jak największej liczby punktów.",
-        "2" : "W każdej rundzie możesz zdobyć {score} punktów, zgadując, gdzie znajduje się skarb.",
-        "3" : "Łącznie odbędzie się {rounds} rund.",
-        "4" : "Przed każdą rundą masz możliwość zdobycia amuletu, który może zwiększyć twoje szanse na sukces.",
-        "5" : "Amulet można kupić za {price} punktów.",
-        "5Free" : "Amulet jest całkowicie darmowy."
+		"1": "Twoim celem jest zdobycie jak największej liczby punktów.",
+		"2": "W każdej rundzie możesz zdobyć {score} punktów, zgadując, gdzie znajduje się skarb.",
+		"3": "Łącznie odbędzie się {rounds} rund.",
+		"4": "Przed każdą rundą masz możliwość zdobycia amuletu, który może zwiększyć twoje szanse na sukces.",
+		"5": "Amulet można kupić za {price} punktów.",
+		"5Free": "Amulet jest całkowicie darmowy."
 	},
 	"start": {
 		"start": "Zacznij"
@@ -33,665 +33,665 @@
 		"canBuyFree": "Kliknij na amulet, aby zdobyć go za darmo",
 		"cannotBuy": "Nie masz wystarczającej liczby punktów, aby zdobyć amulet",
 		"cannotBuyFree": "Nie potrzebujesz punktów, amulet jest za darmo",
-        "refuse": "Nie chcę amuletu"
+		"refuse": "Nie chcę amuletu"
 	},
 	"end": {
 		"title": "Koniec gry",
 		"repeat": "Zagraj ponownie",
-        "noRepeat": "Wypełnij krótki kwestionariusz, a natychmiast zobaczysz wykres, który ujawni coś nowego o Tobie. Może Cię to zaskoczyć."
+		"noRepeat": "Wypełnij krótki kwestionariusz, a natychmiast zobaczysz wykres, który ujawni coś nowego o Tobie. Może Cię to zaskoczyć."
 	},
-    "footer": {
-        "text": "Aplikacja jest częścią badań doktorskich Mgr. Markéty Muczkovej na Uniwersytecie Palackiego w Ołomuńcu. W przypadku pytań prosimy o kontakt pod adresem e-mailowym:"
-    },
-    "questionnaire": {
-        "next" : "Dalej",
-        "back" : "Wstecz",
-        "submitValue" : "Zatwierdź"
-    },
-    "informedConsent": {
-        "title": "Świadoma zgoda na udział w badaniu",
-        "participation_consent": {
-            "consent_statement": "Wyrażam zgodę na udział w badaniu pod nazwą \"Procesy podejmowania decyzji\", które jest częścią pracy doktorskiej.",
-            "research_goal": "Celem badania jest wyjaśnienie procesów podejmowania decyzji przez uczestników za pomocą wizualnych interaktywnych bodźców.",
-            "experiment_principle": "Zasada eksperymentu polega na tym, że uczestnikom będą pokazywane dwie skrzynki. Celem uczestników jest odgadnięcie, w której skrzynce znajduje się skarb. Wybór skrzynki odbywa się za pomocą kliknięcia myszą. Przed wyborem skrzynki można nabyć amulet, który może zwiększyć szansę na wygraną. Uczestnicy mają za zadanie zdobyć jak największą liczbę punktów w \"x\" rundach.",
-            "post_experiment_info": "Następnie uczestnicy wypełnią kwestionariusz, po którego wypełnieniu dowiedzą się, jaki mają dominujący styl myślenia. Na zakończenie uzyskają dostęp do interaktywnych wykresów, które przejrzyście przedstawią ich wyniki i pozwolą na porównanie z innymi.",
-            "duration": "Całkowity czas trwania: 15 minut"
-        },
-        "participant_rights_and_protection": {
-            "information_protection_title": "Informowanie uczestników i ochrona ich praw:",
-            "data_storage": "Wszystkie dane będą przechowywane w zabezpieczonym magazynie. Każdy uczestnik jest prowadzony pod anonimowym kodem. Zanonimizowane dane z eksperymentu będą wykorzystane do napisania artykułu naukowego i pracy doktorskiej.",
-            "withdrawal_right": "Uczestnicy mają prawo do wycofania się z badania i żądania usunięcia swoich danych, jednak nie później niż 30 dni od daty zebrania danych.",
-            "responsible_person": "Osoba odpowiedzialna: mgr Markéta Muczková",
-            "contact": "Kontakt: marketa@muczkova.com"
-        },
-        "potential_risks_and_minimization": {
-            "risk_statement": "Potencjalne ryzyka i ich minimalizacja:",
-            "potential_risks": "Potencjalne ryzyka obejmują kradzież danych lub ich wyciek, co będzie minimalizowane poprzez przechowywanie danych w zabezpieczonej sieci uniwersyteckiej i zakaz przekazywania informacji."
-        },
-        "personal_data_processing_consent": {
-            "processing_consent_title": "Zgoda na przetwarzanie danych osobowych",
-            "consent_declaration": "Niniejszym wyrażam zgodę badaczce mgr Markécie Muczkovej z laboratorium kognitywnego CO-LAB z siedzibą w Ołomuńcu, tr. Svobody 26, IČ: 61989592 (dalej „administrator”), aby zgodnie z rozporządzeniem nr 679/2016 o ochronie danych osobowych osób fizycznych (dalej „GDPR”) przetwarzała następujące dane osobowe:",
-            "personal_data_type_1": "Dane z kwestionariusza (w tym płeć, wiek)",
-            "personal_data_type_2": "Dane z interaktywnego badania",
-            "personal_data_type_3": "Adres e-mail (w przypadku podania)",
-            "data_processing_purpose": "Te dane osobowe są niezbędne do celów badania. Dane będą przetwarzane przez administratora przez czas niezbędny do realizacji celu lub do odwołania zgody.",
-            "withdrawal_statement": "Niniejszym wyrażam wyraźną zgodę na powyższe przetwarzanie. Zgodę można wycofać w dowolnym momencie, wysyłając e-mail na adres kontaktowy marketa@muczkova.com."
-        },
-        "gdpr_rights": {
-            "rights_statement": "Zgodnie z RODO masz prawo:",
-            "right_1": "Wycofać zgodę",
-            "right_2": "Żądać informacji, jakie Twoje dane osobowe przetwarzamy",
-            "right_3": "Żądać wyjaśnień dotyczących przetwarzania danych osobowych",
-            "right_4": "Żądać dostępu do tych danych",
-            "right_5": "Żądać poprawienia, usunięcia danych osobowych, ograniczenia przetwarzania i wniesienia sprzeciwu wobec przetwarzania"
-        },
-        "final_declaration": {
-            "declaration": "Oświadczam, że zostałem/am wystarczająco poinformowany/a o badaniu i jego celach, rozumiem możliwe ryzyka i przysługujące mi prawa. Wyrażam zgodę na udział w tym badaniu na powyższych warunkach i zgadzam się na przetwarzanie danych osobowych."
-        },
-        "agreeAndStart": "Zgadzam się i kontynuuję",
-        "continue": "Kontynuować"
-    },
-    "result": {
-        "title" : "Wyniki eksperymentu Amulet",
-        "description" : "Dziękujemy za udział w badaniu. Poniżej znajdziesz wyniki eksperymentu.",
-        "thinkingstyle" : {
-            "title" : "Style myślenia"
-        },
-        "beliefinventory" : {
-            "title" : "Wzorce przekonań"
-        },
-        "combined" : {
-            "title" : "Wyniki łączone",
-            "description" : "Wykres przedstawia różne style myślenia i przekonania, które razem kształtują procesy decyzyjne. Otwartość przynosi elastyczność, podczas gdy zamkniętość zapewnia stabilność. Intuicyjne podejście przyspiesza podejmowanie decyzji, podczas gdy wysiłkowe myślenie je spowalnia, ale czyni bardziej dokładnym. Wiara w siły nadprzyrodzone i wpływy duchowe kształtuje oczekiwania dotyczące wyników, podczas gdy przekonanie o wpływie myśli na rzeczywistość może wzmacniać pewność w podejmowane decyzje. Wykres pokazuje, w jakim stopniu te czynniki wpływają na procesy decyzyjne."
-        },
-        "a" : {
-            "title" : "Aktywnie otwarte myślenie",
-            "description" : "Odradza skłonność do rozważania różnych perspektyw i gotowość do zmiany opinii w świetle nowych informacji. Wysokie wyniki wskazują na preferencję do kwestionowania założeń i szukania dowodów przed podjęciem decyzji."
-        },
-        "b" : {
-            "title" : "Zamknięte myślenie",
-            "description" : "Oznacza skłonność do trzymania się ustalonych przekonań i oporu przed rozważaniem alternatywnych punktów widzenia. Wysokie wyniki odzwierciedlają preferencję dla spójności i stabilności myślenia, z mniejszą skłonnością do kwestionowania istniejących przekonań."
-        },
-        "c" : {
-            "title" : "Preferencja intuicyjnego myślenia",
-            "description" : "Opisuje poleganie na instynkcie, uczuciach i natychmiastowych wrażeniach przy podejmowaniu decyzji. Wyższe wyniki sugerują komfort z szybkim osądem bez dogłębnych przemyśleń."
-        },
-        "d" : {
-            "title" : "Preferencja wysiłkowego myślenia",
-            "description" : "Odradza skłonność do dokładnego, refleksyjnego i analitycznego myślenia w obliczu decyzji. Wyższe wyniki wskazują na zadowolenie z gruntownego oceniania sytuacji przed podjęciem decyzji, z preferencją dla bardziej przemyślanego podejścia."
-        },
-        "s" : {
-            "title" : "Zdobyty wynik",
-            "description" : "Twój wynik to {score} punktów.",
-            "you": "Twój wynik",
-            "average": "Średni wynik",
-            "best": "Najlepszy wynik"
-        },
-        "ibiF1" : {
-            "title" : "Przekonania magiczne",
-            "description" : "Odradza wiarę w nadprzyrodzone siły lub zjawiska, takie jak szczęście, przeznaczenie lub mistyczne moce. Wyższe wyniki sugerują przekonanie, że rezultaty mogą być pod wpływem sił wykraczających poza świat naturalny."
-        },
-        "ibiF2" : {
-            "title" : "Duchowe połączenie",
-            "description" : "Wskazuje na wiarę w niematerialne lub transcendentne doświadczenia. Wyższe wyniki sugerują skupienie na duchowych wymiarach, takich jak połączenie z wyższą mocą lub przekonanie o osobistym duchowym rozwoju."
-        },
-        "ibiF3" : {
-            "title" : "Przekonanie o wpływie umysłu",
-            "description" : "Odradza przekonanie, że myśli i emocje mogą wpływać na rzeczywistość, lub że myślenie o jakimś czynie jest równoznaczne z jego wykonaniem. Wyższe wyniki sugerują postrzeganie, że stany wewnętrzne lub myśli mają bezpośredni wpływ na rzeczywiste zdarzenia i rezultaty."
-        },
-        "share" : {
-            "title" : "Udostępnij wyniki",
-            "description" : "Ciekawi Cię, jak Twoje przekonania i styl myślenia różnią się od tych u znajomych i rodziny? Udostępnij swoje wyniki i zaproś ich do wzięcia udziału w eksperymencie – odkryj, kto myśli podobnie, a kto Cię zaskoczy!",
-            "copyResult" : "Skopiuj link do wyników",
-            "copyExperiment" : "Skopiuj link do eksperymentu",
-            "copied" : "Skopiowane!"
-        }
-    },
-    "questions": {
-        "Q1IBI": {
-            "question" : "Wykonuję specjalne czynności po to, by zapobiec nieszczęściu.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q2IBI": {
-            "question" : "Unikam pechowych liczb.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q3IBI": {
-            "question" : "Magia sprawia, że zdarzają się cuda.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q4IBI": {
-            "question" : "Magiczne moce wpłynęły na moje życie.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" :"Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q5IBI": {
-            "question" : "Większość rzeczy, jakie się nam przytrafiają, są wynikiem przeznaczenia.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q6IBI": {
-            "question" : "Czasami wykonuję specjalne rytuały ochronne.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q7IBI": {
-            "question" : "Niemożliwym jest rzucenie zaklęcia magicznego.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q8IBI": {
-            "question" : "Amulety przynoszące szczęście nie działają.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q9IBI": {
-            "question" : "Wierzę w magię.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q10IBI": {
-            "question" : "Nigdy nie powinno się kusić losu.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q11IBI": {
-            "question" : "Nie wierzę w duchową/ nadprzyrodzoną obecność.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q12IBI": {
-            "question" : "Wierzę w siły wyższe lub Boga.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q13IBI": {
-            "question" : "Dusza przestaje istnieć po śmierci.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q14IBI": {
-            "question" : "Wierzę, że anioł stróż bądź inne siły duchowe mnie chronią.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q15IBI": {
-            "question" : "To tylko kwestia czasu kiedy nauka będzie w stanie wszystko wyjaśnić.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q16IBI": {
-            "question" : "Istnieje niewidzialna siła prowadząca nas wszystkich.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q17IBI": {
-            "question" : "Nauka jest kluczem do zrozumienia jak dzieją się rzeczy.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q18IBI": {
-            "question" : "Modlę się, aby odpędzić nieszczęście.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q19IBI": {
-            "question" : "Życie to nic innego jak seria przypadkowych zdarzeń.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q20IBI": {
-            "question" : "Jeśli myślę o czymś za często to się to wydarzy.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q21IBI": {
-            "question" : "Jeżeli dużo myślę o czymś złym to się zdarzy.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q22IBI": {
-            "question" : "Moje myśli same w sobie kształtują moją rzeczywistość.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q23IBI": {
-            "question" : "Czasami mam przeczucie, że coś się wydarzy zanim ma to miejsce.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q24IBI": {
-            "question" : "Czasami zmieniam plany bo mam złe przeczucie.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q1TS": {
-            "question" : "To ważne aby pozostać przy swoich wierzeniach, nawet jeżeli przedstawione są nam dowody temu przeczące.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q2TS": {
-            "question" : "Poczucie, że coś jest prawdziwe jest ważniejsze niż dowody.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q3TS": {
-            "question" : "Tylko dlatego, że dowody przeczą moim obecnym przekonaniom nie oznacza to, że moje przekonania są błędne.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q4TS": {
-            "question" : "Mogą istnieć dowody przeciwko temu w co wierzę, ale nie znaczy to, że muszę zmienić przez to moje przekonania.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q5TS": {
-            "question" : "Nawet jeżeli istnieje konkretny dowód przeczący temu, co uważasz za prawdziwe,  utrzymanie swojego poglądu jest w porządku.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q6TS": {
-            "question" : "Niezależnie od tematu, to co uznajesz za prawdziwe jest ważniejsze od dowodów będących przeciw.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q7TS": {
-            "question" : "Myślę, że istnieje dużo złych dróg, ale tylko jedna właściwa droga do prawie wszystkiego.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q8TS": {
-            "question" : "Zgodnie z moim doświadczeniem prawda jest często czarno-biała.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q9TS": {
-            "question" : "Prawda nigdy nie jest względna.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q10TS": {
-            "question" : "Prawda się nie zmienia.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q11TS": {
-            "question" : "Albo coś jest prawdziwe, albo fałszywe, nie ma nic pomiędzy.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q12TS": {
-            "question" : "Nie ma niczego pośrodku pomiędzy tym co prawdziwe a tym co fałszywe.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q13TS": {
-            "question" : "Lubię polegać na mojej intuicji.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q14TS": {
-            "question" : "Wierzę w poleganie na moich przeczuciach.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q15TS": {
-            "question" : "Kiedy podejmuję decyzję mam tendencję do polegania na swojej intuicji.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q16TS": {
-            "question" : "Słuchanie mojego wewnętrznego głosu zazwyczaj ułatwia mi w rozwiązywaniu. problemu życiowych.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q17TS": {
-            "question" : "Intuicja jest najlepszym przewodnikiem w podejmowaniu decyzji.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q18TS": {
-            "question" : "Często podążam za intuicją przy podejmowaniu szybkich decyzji.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q19TS": {
-            "question" : "Nie jestem za dobry w rozwiązywaniu skomplikowanych problemów.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q20TS": {
-            "question" : "Rozmyślanie nie jest moim ulubionym sposobem spędzania czasu.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q21TS": {
-            "question" : "Staram się unikać sytuacji, które wymagają głębszego myślenia o czymś.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q22TS": {
-            "question" : "Nie jestem osobą myślącą analitycznie.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q23TS": {
-            "question" : "Uważne, ostrożne rozważanie rzeczy nie jest moją mocną stroną.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "Q24TS": {
-            "question" : "Długie, intensywne myślenie o czymś przynosi mi niewiele satysfakcji.",
-            "options" : {
-                "1" : "Zdecydowanie się nie zgadzam",
-                "2" : "Nie zgadzam się",
-                "3" : "Ani się nie zgadzam, ani się nie zgadzam",
-                "4" : "Zgadzam się",
-                "5" : "Zdecydowanie się zgadzam"
-            }
-        },
-        "age": {
-            "question" : "Ile masz lat?"
-        },
-        "gender": {
-            "question" : "Jaka jest twoja płeć?",
-            "options" : {
-                "F" : "Kobieta",
-                "M" : "Mężczyzna",
-                "O" : "Inny",
-                "N" : "Nie chcę odpowiadać"
-            }
-        },
-        "QamuletEffect": {
-            "question" : "W jakim stopniu uważasz, że amulet miał wpływ na twój sukces?",
-            "options" : {
-                "1" : "Żaden",
-                "2" : "Łagodny",
-                "3" : "Nie wiem",
-                "4" : "Wyraźny",
-                "5" : "Ekstremalny"
-            }
-        },
-        "QstrategyEffect": {
-            "question" : "W jakim stopniu uważasz, że twoja strategia gry wpłynęła na wynik?",
-            "options" : {
-                "1" : "Żaden",
-                "2" : "Łagodny",
-                "3" : "Nie wiem",
-                "4" : "Wyraźny",
-                "5" : "Ekstremalny"
-            }
-        },
-        "QchanceEffect": {
-            "question" : "Jaką część sukcesu przypisujesz przypadkowi?",
-            "options" : {
-                "1" : "Żaden",
-                "2" : "Łagodny",
-                "3" : "Nie wiem",
-                "4" : "Wyraźny",
-                "5" : "Ekstremalny"
-            }
-        },
-        "QlikeExperience": {
-            "question" : "Jak bardzo podobało ci się to doświadczenie?",
-            "options" : {
-                "1" : "Wcale",
-                "2" : "Raczej nie lubiłem",
-                "3" : "Tak naprawdę nie wiem",
-                "4" : "Raczej polubiłem",
-                "5" : "Bardzo"
-            }
-        },
-        "QfrustrationLevel": {
-            "question" : "Jak bardzo frustrujące było to doświadczenie dla ciebie?",
-            "options" : {
-                "1" : "Żaden",
-                "2" : "Łagodny",
-                "3" : "Nie wiem",
-                "4" : "Wyraźny",
-                "5" : "Ekstremalny"
-            }
-        },
-        "email": {
-            "question" : "Kiedy artykuł z badań zostanie opublikowany w czasopiśmie naukowym, możemy go wysłać na twój email."
-        }
-    }
+	"footer": {
+		"text": "Aplikacja jest częścią badań doktorskich Mgr. Markéty Muczkovej na Uniwersytecie Palackiego w Ołomuńcu. W przypadku pytań prosimy o kontakt pod adresem e-mailowym:"
+	},
+	"questionnaire": {
+		"next": "Dalej",
+		"back": "Wstecz",
+		"submitValue": "Zatwierdź"
+	},
+	"informedConsent": {
+		"title": "Świadoma zgoda na udział w badaniu",
+		"participation_consent": {
+			"consent_statement": "Wyrażam zgodę na udział w badaniu pod nazwą \"Procesy podejmowania decyzji\", które jest częścią pracy doktorskiej.",
+			"research_goal": "Celem badania jest wyjaśnienie procesów podejmowania decyzji przez uczestników za pomocą wizualnych interaktywnych bodźców.",
+			"experiment_principle": "Zasada eksperymentu polega na tym, że uczestnikom będą pokazywane dwie skrzynki. Celem uczestników jest odgadnięcie, w której skrzynce znajduje się skarb. Wybór skrzynki odbywa się za pomocą kliknięcia myszą. Przed wyborem skrzynki można nabyć amulet, który może zwiększyć szansę na wygraną. Uczestnicy mają za zadanie zdobyć jak największą liczbę punktów w \"x\" rundach.",
+			"post_experiment_info": "Następnie uczestnicy wypełnią kwestionariusz, po którego wypełnieniu dowiedzą się, jaki mają dominujący styl myślenia. Na zakończenie uzyskają dostęp do interaktywnych wykresów, które przejrzyście przedstawią ich wyniki i pozwolą na porównanie z innymi.",
+			"duration": "Całkowity czas trwania: 15 minut"
+		},
+		"participant_rights_and_protection": {
+			"information_protection_title": "Informowanie uczestników i ochrona ich praw:",
+			"data_storage": "Wszystkie dane będą przechowywane w zabezpieczonym magazynie. Każdy uczestnik jest prowadzony pod anonimowym kodem. Zanonimizowane dane z eksperymentu będą wykorzystane do napisania artykułu naukowego i pracy doktorskiej.",
+			"withdrawal_right": "Uczestnicy mają prawo do wycofania się z badania i żądania usunięcia swoich danych, jednak nie później niż 30 dni od daty zebrania danych.",
+			"responsible_person": "Osoba odpowiedzialna: mgr Markéta Muczková",
+			"contact": "Kontakt: marketa@muczkova.com"
+		},
+		"potential_risks_and_minimization": {
+			"risk_statement": "Potencjalne ryzyka i ich minimalizacja:",
+			"potential_risks": "Potencjalne ryzyka obejmują kradzież danych lub ich wyciek, co będzie minimalizowane poprzez przechowywanie danych w zabezpieczonej sieci uniwersyteckiej i zakaz przekazywania informacji."
+		},
+		"personal_data_processing_consent": {
+			"processing_consent_title": "Zgoda na przetwarzanie danych osobowych",
+			"consent_declaration": "Niniejszym wyrażam zgodę badaczce mgr Markécie Muczkovej z laboratorium kognitywnego CO-LAB z siedzibą w Ołomuńcu, tr. Svobody 26, IČ: 61989592 (dalej „administrator”), aby zgodnie z rozporządzeniem nr 679/2016 o ochronie danych osobowych osób fizycznych (dalej „GDPR”) przetwarzała następujące dane osobowe:",
+			"personal_data_type_1": "Dane z kwestionariusza (w tym płeć, wiek)",
+			"personal_data_type_2": "Dane z interaktywnego badania",
+			"personal_data_type_3": "Adres e-mail (w przypadku podania)",
+			"data_processing_purpose": "Te dane osobowe są niezbędne do celów badania. Dane będą przetwarzane przez administratora przez czas niezbędny do realizacji celu lub do odwołania zgody.",
+			"withdrawal_statement": "Niniejszym wyrażam wyraźną zgodę na powyższe przetwarzanie. Zgodę można wycofać w dowolnym momencie, wysyłając e-mail na adres kontaktowy marketa@muczkova.com."
+		},
+		"gdpr_rights": {
+			"rights_statement": "Zgodnie z RODO masz prawo:",
+			"right_1": "Wycofać zgodę",
+			"right_2": "Żądać informacji, jakie Twoje dane osobowe przetwarzamy",
+			"right_3": "Żądać wyjaśnień dotyczących przetwarzania danych osobowych",
+			"right_4": "Żądać dostępu do tych danych",
+			"right_5": "Żądać poprawienia, usunięcia danych osobowych, ograniczenia przetwarzania i wniesienia sprzeciwu wobec przetwarzania"
+		},
+		"final_declaration": {
+			"declaration": "Oświadczam, że zostałem/am wystarczająco poinformowany/a o badaniu i jego celach, rozumiem możliwe ryzyka i przysługujące mi prawa. Wyrażam zgodę na udział w tym badaniu na powyższych warunkach i zgadzam się na przetwarzanie danych osobowych."
+		},
+		"agreeAndStart": "Zgadzam się i kontynuuję",
+		"continue": "Kontynuować"
+	},
+	"result": {
+		"title": "Wyniki eksperymentu Amulet",
+		"description": "Dziękujemy za udział w badaniu. Poniżej znajdziesz wyniki eksperymentu.",
+		"thinkingstyle": {
+			"title": "Style myślenia"
+		},
+		"beliefinventory": {
+			"title": "Wzorce przekonań"
+		},
+		"combined": {
+			"title": "Wyniki łączone",
+			"description": "Wykres przedstawia różne style myślenia i przekonania, które razem kształtują procesy decyzyjne. Otwartość przynosi elastyczność, podczas gdy zamkniętość zapewnia stabilność. Intuicyjne podejście przyspiesza podejmowanie decyzji, podczas gdy wysiłkowe myślenie je spowalnia, ale czyni bardziej dokładnym. Wiara w siły nadprzyrodzone i wpływy duchowe kształtuje oczekiwania dotyczące wyników, podczas gdy przekonanie o wpływie myśli na rzeczywistość może wzmacniać pewność w podejmowane decyzje. Wykres pokazuje, w jakim stopniu te czynniki wpływają na procesy decyzyjne."
+		},
+		"a": {
+			"title": "Aktywnie otwarte myślenie",
+			"description": "Odradza skłonność do rozważania różnych perspektyw i gotowość do zmiany opinii w świetle nowych informacji. Wysokie wyniki wskazują na preferencję do kwestionowania założeń i szukania dowodów przed podjęciem decyzji."
+		},
+		"b": {
+			"title": "Zamknięte myślenie",
+			"description": "Oznacza skłonność do trzymania się ustalonych przekonań i oporu przed rozważaniem alternatywnych punktów widzenia. Wysokie wyniki odzwierciedlają preferencję dla spójności i stabilności myślenia, z mniejszą skłonnością do kwestionowania istniejących przekonań."
+		},
+		"c": {
+			"title": "Preferencja intuicyjnego myślenia",
+			"description": "Opisuje poleganie na instynkcie, uczuciach i natychmiastowych wrażeniach przy podejmowaniu decyzji. Wyższe wyniki sugerują komfort z szybkim osądem bez dogłębnych przemyśleń."
+		},
+		"d": {
+			"title": "Preferencja wysiłkowego myślenia",
+			"description": "Odradza skłonność do dokładnego, refleksyjnego i analitycznego myślenia w obliczu decyzji. Wyższe wyniki wskazują na zadowolenie z gruntownego oceniania sytuacji przed podjęciem decyzji, z preferencją dla bardziej przemyślanego podejścia."
+		},
+		"s": {
+			"title": "Zdobyty wynik",
+			"description": "Twój wynik to {score} punktów.",
+			"you": "Twój wynik",
+			"average": "Średni wynik",
+			"best": "Najlepszy wynik"
+		},
+		"ibiF1": {
+			"title": "Przekonania magiczne",
+			"description": "Odradza wiarę w nadprzyrodzone siły lub zjawiska, takie jak szczęście, przeznaczenie lub mistyczne moce. Wyższe wyniki sugerują przekonanie, że rezultaty mogą być pod wpływem sił wykraczających poza świat naturalny."
+		},
+		"ibiF2": {
+			"title": "Duchowe połączenie",
+			"description": "Wskazuje na wiarę w niematerialne lub transcendentne doświadczenia. Wyższe wyniki sugerują skupienie na duchowych wymiarach, takich jak połączenie z wyższą mocą lub przekonanie o osobistym duchowym rozwoju."
+		},
+		"ibiF3": {
+			"title": "Przekonanie o wpływie umysłu",
+			"description": "Odradza przekonanie, że myśli i emocje mogą wpływać na rzeczywistość, lub że myślenie o jakimś czynie jest równoznaczne z jego wykonaniem. Wyższe wyniki sugerują postrzeganie, że stany wewnętrzne lub myśli mają bezpośredni wpływ na rzeczywiste zdarzenia i rezultaty."
+		},
+		"share": {
+			"title": "Udostępnij wyniki",
+			"description": "Ciekawi Cię, jak Twoje przekonania i styl myślenia różnią się od tych u znajomych i rodziny? Udostępnij swoje wyniki i zaproś ich do wzięcia udziału w eksperymencie – odkryj, kto myśli podobnie, a kto Cię zaskoczy!",
+			"copyResult": "Skopiuj link do wyników",
+			"copyExperiment": "Skopiuj link do eksperymentu",
+			"copied": "Skopiowane!"
+		}
+	},
+	"questions": {
+		"Q1IBI": {
+			"question": "Wykonuję specjalne czynności po to, by zapobiec nieszczęściu.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q2IBI": {
+			"question": "Unikam pechowych liczb.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q3IBI": {
+			"question": "Magia sprawia, że zdarzają się cuda.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q4IBI": {
+			"question": "Magiczne moce wpłynęły na moje życie.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q5IBI": {
+			"question": "Większość rzeczy, jakie się nam przytrafiają, są wynikiem przeznaczenia.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q6IBI": {
+			"question": "Czasami wykonuję specjalne rytuały ochronne.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q7IBI": {
+			"question": "Niemożliwym jest rzucenie zaklęcia magicznego.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q8IBI": {
+			"question": "Amulety przynoszące szczęście nie działają.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q9IBI": {
+			"question": "Wierzę w magię.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q10IBI": {
+			"question": "Nigdy nie powinno się kusić losu.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q11IBI": {
+			"question": "Nie wierzę w duchową/ nadprzyrodzoną obecność.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q12IBI": {
+			"question": "Wierzę w siły wyższe lub Boga.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q13IBI": {
+			"question": "Dusza przestaje istnieć po śmierci.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q14IBI": {
+			"question": "Wierzę, że anioł stróż bądź inne siły duchowe mnie chronią.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q15IBI": {
+			"question": "To tylko kwestia czasu kiedy nauka będzie w stanie wszystko wyjaśnić.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q16IBI": {
+			"question": "Istnieje niewidzialna siła prowadząca nas wszystkich.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q17IBI": {
+			"question": "Nauka jest kluczem do zrozumienia jak dzieją się rzeczy.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q18IBI": {
+			"question": "Modlę się, aby odpędzić nieszczęście.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q19IBI": {
+			"question": "Życie to nic innego jak seria przypadkowych zdarzeń.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q20IBI": {
+			"question": "Jeśli myślę o czymś za często to się to wydarzy.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q21IBI": {
+			"question": "Jeżeli dużo myślę o czymś złym to się zdarzy.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q22IBI": {
+			"question": "Moje myśli same w sobie kształtują moją rzeczywistość.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q23IBI": {
+			"question": "Czasami mam przeczucie, że coś się wydarzy zanim ma to miejsce.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q24IBI": {
+			"question": "Czasami zmieniam plany bo mam złe przeczucie.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q1TS": {
+			"question": "To ważne aby pozostać przy swoich wierzeniach, nawet jeżeli przedstawione są nam dowody temu przeczące.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q2TS": {
+			"question": "Poczucie, że coś jest prawdziwe jest ważniejsze niż dowody.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q3TS": {
+			"question": "Tylko dlatego, że dowody przeczą moim obecnym przekonaniom nie oznacza to, że moje przekonania są błędne.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q4TS": {
+			"question": "Mogą istnieć dowody przeciwko temu w co wierzę, ale nie znaczy to, że muszę zmienić przez to moje przekonania.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q5TS": {
+			"question": "Nawet jeżeli istnieje konkretny dowód przeczący temu, co uważasz za prawdziwe,  utrzymanie swojego poglądu jest w porządku.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q6TS": {
+			"question": "Niezależnie od tematu, to co uznajesz za prawdziwe jest ważniejsze od dowodów będących przeciw.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q7TS": {
+			"question": "Myślę, że istnieje dużo złych dróg, ale tylko jedna właściwa droga do prawie wszystkiego.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q8TS": {
+			"question": "Zgodnie z moim doświadczeniem prawda jest często czarno-biała.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q9TS": {
+			"question": "Prawda nigdy nie jest względna.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q10TS": {
+			"question": "Prawda się nie zmienia.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q11TS": {
+			"question": "Albo coś jest prawdziwe, albo fałszywe, nie ma nic pomiędzy.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q12TS": {
+			"question": "Nie ma niczego pośrodku pomiędzy tym co prawdziwe a tym co fałszywe.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q13TS": {
+			"question": "Lubię polegać na mojej intuicji.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q14TS": {
+			"question": "Wierzę w poleganie na moich przeczuciach.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q15TS": {
+			"question": "Kiedy podejmuję decyzję mam tendencję do polegania na swojej intuicji.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q16TS": {
+			"question": "Słuchanie mojego wewnętrznego głosu zazwyczaj ułatwia mi w rozwiązywaniu. problemu życiowych.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q17TS": {
+			"question": "Intuicja jest najlepszym przewodnikiem w podejmowaniu decyzji.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q18TS": {
+			"question": "Często podążam za intuicją przy podejmowaniu szybkich decyzji.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q19TS": {
+			"question": "Nie jestem za dobry w rozwiązywaniu skomplikowanych problemów.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q20TS": {
+			"question": "Rozmyślanie nie jest moim ulubionym sposobem spędzania czasu.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q21TS": {
+			"question": "Staram się unikać sytuacji, które wymagają głębszego myślenia o czymś.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q22TS": {
+			"question": "Nie jestem osobą myślącą analitycznie.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q23TS": {
+			"question": "Uważne, ostrożne rozważanie rzeczy nie jest moją mocną stroną.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"Q24TS": {
+			"question": "Długie, intensywne myślenie o czymś przynosi mi niewiele satysfakcji.",
+			"options": {
+				"1": "Zdecydowanie się nie zgadzam",
+				"2": "Nie zgadzam się",
+				"3": "Ani się nie zgadzam, ani się nie zgadzam",
+				"4": "Zgadzam się",
+				"5": "Zdecydowanie się zgadzam"
+			}
+		},
+		"age": {
+			"question": "Ile masz lat?"
+		},
+		"gender": {
+			"question": "Jaka jest twoja płeć?",
+			"options": {
+				"F": "Kobieta",
+				"M": "Mężczyzna",
+				"O": "Inny",
+				"N": "Nie chcę odpowiadać"
+			}
+		},
+		"QamuletEffect": {
+			"question": "W jakim stopniu uważasz, że amulet miał wpływ na twój sukces?",
+			"options": {
+				"1": "Żaden",
+				"2": "Łagodny",
+				"3": "Nie wiem",
+				"4": "Wyraźny",
+				"5": "Ekstremalny"
+			}
+		},
+		"QstrategyEffect": {
+			"question": "W jakim stopniu uważasz, że twoja strategia gry wpłynęła na wynik?",
+			"options": {
+				"1": "Żaden",
+				"2": "Łagodny",
+				"3": "Nie wiem",
+				"4": "Wyraźny",
+				"5": "Ekstremalny"
+			}
+		},
+		"QchanceEffect": {
+			"question": "Jaką część sukcesu przypisujesz przypadkowi?",
+			"options": {
+				"1": "Żaden",
+				"2": "Łagodny",
+				"3": "Nie wiem",
+				"4": "Wyraźny",
+				"5": "Ekstremalny"
+			}
+		},
+		"QlikeExperience": {
+			"question": "Jak bardzo podobało ci się to doświadczenie?",
+			"options": {
+				"1": "Wcale",
+				"2": "Raczej nie lubiłem",
+				"3": "Tak naprawdę nie wiem",
+				"4": "Raczej polubiłem",
+				"5": "Bardzo"
+			}
+		},
+		"QfrustrationLevel": {
+			"question": "Jak bardzo frustrujące było to doświadczenie dla ciebie?",
+			"options": {
+				"1": "Żaden",
+				"2": "Łagodny",
+				"3": "Nie wiem",
+				"4": "Wyraźny",
+				"5": "Ekstremalny"
+			}
+		},
+		"email": {
+			"question": "Kiedy artykuł z badań zostanie opublikowany w czasopiśmie naukowym, możemy go wysłać na twój email."
+		}
+	}
 }

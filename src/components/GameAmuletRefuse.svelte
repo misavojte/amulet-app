@@ -32,7 +32,6 @@
 		padding: 0;
 		cursor: pointer;
 		outline-offset: 4px;
-		transition: all 0.6s;
 		transition: opacity 0.6s ease 0.2s;
 		/* Button is coplanar (Z=0) with its preserve-3d ancestors, so the 3D depth
 		   test z-fights as the pointer moves — cursor and :hover flicker on macOS.
@@ -40,7 +39,7 @@
 		transform: translateZ(1px);
 		backface-visibility: hidden;
 		-webkit-backface-visibility: hidden;
-		&&:disabled {
+		&:disabled {
 			opacity: 0;
 			cursor: default;
 			pointer-events: none;
@@ -51,8 +50,6 @@
 		padding: 12px 42px;
 		border-radius: 12px;
 		font-size: 1.5rem;
-		background: #d995d9;
-		color: white;
 		transform: translateY(-6px);
 		transition: all 0.1s;
 	}
@@ -67,30 +64,4 @@
 	.pushable:active .front {
 		transform: translateY(-2px);
 	}
-
-	/*
-	button {
-		background: none;
-		border: none;
-		padding: 10px 15px;
-		border-radius: 4px;
-		border: 2px solid;
-		cursor: pointer;
-		color: #c23b22;
-		margin-bottom: 15px;
-		font-size: 1.5rem;
-		width: 100%;
-		box-sizing: border-box;
-		transition: all 0.6s;
-		&&:hover {
-			background-color: #c23b22;
-			border: 2px solid #c23b22;
-			color: #fff;
-		}
-		&&:disabled {
-			opacity: 0;
-			cursor: default;
-			pointer-events: none;
-		}
-	}*/
 </style>

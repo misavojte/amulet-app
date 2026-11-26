@@ -1,11 +1,10 @@
+<!-- Full results page after the game and questionnaire. -->
 <script lang="ts">
-	import ResultScore from './ResultScore.svelte';
-	import ResultShare from './ResultShare.svelte';
-	import ResultThinkingStyle from './ResultThinkingStyle.svelte';
 	import { _ } from 'svelte-i18n';
 	import { base } from '$app/paths';
-	import ResultBeliefInventory from './ResultBeliefInventory.svelte';
-	import ResultCombined from './ResultCombined.svelte';
+	import ResultScore from './ResultScore.svelte';
+	import ResultShare from './ResultShare.svelte';
+	import ResultScalesSummary from './ResultScalesSummary.svelte';
 </script>
 
 <svelte:head>
@@ -16,9 +15,7 @@
 	<meta property="og:image:height" content="527" />
 </svelte:head>
 
-<h1 class="text-3xl lg:text-4xl font-bold mt-8">{$_('result.title')}</h1>
-<ResultThinkingStyle />
-<ResultBeliefInventory />
-<ResultScore />
-<ResultCombined />
+<ResultScalesSummary>
+	<ResultScore />
+</ResultScalesSummary>
 <ResultShare />

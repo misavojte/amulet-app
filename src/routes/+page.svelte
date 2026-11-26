@@ -1,146 +1,72 @@
+<!--
+	Main experiment: language choice -> informed consent -> game -> questionnaire -> results.
+-->
 <script lang="ts">
-	import { _ } from 'svelte-i18n';
+	import { setContext } from 'svelte';
+	import { goto } from '$app/navigation';
 	import LanguagePick from '../components/LanguagePick.svelte';
 	import Intro from '../components/Intro.svelte';
 	import Game from '../components/Game.svelte';
 	import Footer from '../components/Footer.svelte';
-
-	// i18n.js
-	import { init, addMessages } from 'svelte-i18n';
-	import en from '../locales/en.json';
-	import pl from '../locales/pl.json';
-	import cs from '../locales/cs.json';
-	import type { QuestionnaireScore } from '$lib/interfaces/IQuestionAmulet';
-	import { createUserState } from '../stores/UserState';
-	import { setContext } from 'svelte';
-	import { getAuthAnonymousUser } from '../firebase';
-	import { TimestampGameService } from '$lib/services/TimestampGameService';
-	import { type GameState } from '$lib';
-	import { demoQuestions, gameQuestions, questions } from '../configs/questions';
-	import { TimestampQuestionnaireService } from '$lib/services/TimestampQuestionnaireService';
-	import { goto } from '$app/navigation';
-	import { BeliefInventoryService } from '$lib/services/BeliefInventoryService';
-	import { ThinkingStyleService } from '$lib/services/ThinkingStyleService';
-	import { fisherYatesShuffle } from '$lib/utils/shuffle';
 	import AppQuestionnaire from '../components/AppQuestionnaire.svelte';
+	import type { GameConfig, GameState, Scenario } from '$lib';
+	import { setupI18n } from '$lib/i18n';
+	import { createResultSearchParams } from '$lib/results';
+	import { fisherYatesShuffle } from '$lib/utils/shuffle';
+	import { TimestampGameService } from '$lib/services/TimestampGameService';
+	import { TimestampQuestionnaireService } from '$lib/services/TimestampQuestionnaireService';
+	import { createUserState } from '../stores/UserState';
+	import { getAuthAnonymousUser } from '../firebase';
+	import { demoQuestions, gameQuestions, questions } from '../configs/questions';
 
-	/**
-	 * Language setup
-	 * Using svelte-i18n
-	 */
-	addMessages('en', en);
-	addMessages('pl', pl);
-	addMessages('cs', cs);
+	setupI18n();
 
-	init({
-		fallbackLocale: 'en',
-		initialLocale: 'en'
-	});
+	let stage: 'LanguagePick' | 'Info' | 'Experiment' | 'Questionnaire' = 'LanguagePick';
 
-	let stage = 'LanguagePick';
-
-	const handleLocaleChange = () => {
-		stage = 'Info';
-	};
-
-	/**
-	 * User setup
-	 * Using UserState component
-	 */
 	const userState = createUserState();
-	const sessionId = Date.now().toString() + '_' + Math.random().toString();
-	getAuthAnonymousUser().then((userId) => {
-		userState.set({
-			userId,
-			sessionId
-		});
-	});
+	const sessionId = `${Date.now()}_${Math.random()}`;
+	getAuthAnonymousUser().then((userId) => userState.set({ userId, sessionId }));
 	setContext('userState', userState);
 
-	/**
-	 * Game setup
-	 * Using Game component
-	 * Game component is responsible for handling the game logic and rendering
-	 * We need to pass the game configuration and timestamp service
-	 */
-	let savedUserScore: number | null = null;
+	// Random assignment to a scenario with probabilities 4/6 Random, 1/6 AlwaysWin, 1/6 AlwaysLose.
+	const scenarios: Scenario[] = ['Random', 'Random', 'Random', 'Random', 'AlwaysWin', 'AlwaysLose'];
+	const scenario = scenarios[Math.floor(Math.random() * scenarios.length)];
 
-	// decide scenario between 'Random', 'AlwaysWin', 'AlwaysLose'
-	// in chances 4 : 1 : 1 by randomly selecting
-	const scenarioArray = ['Random', 'AlwaysWin', 'AlwaysLose', 'Random', 'Random', 'Random'];
-	const randomScenario = fisherYatesShuffle(scenarioArray)[0];
-
-	const gameConfig = {
+	const gameConfig: GameConfig = {
 		allowRepeat: false,
 		numberOfRounds: 15,
 		startScore: 0,
-		scenario: randomScenario,
+		scenario,
 		priceOfAmulet: 0,
 		scoreOnWin: 30
 	};
-
 	const timestampService = new TimestampGameService();
 
+	let gameScore: number | null = null;
+
 	const handleGameCompleteEnd = (e: CustomEvent<GameState>) => {
-		savedUserScore = e.detail.score;
-		console.log('Game complete', savedUserScore);
+		gameScore = e.detail.score;
 		stage = 'Questionnaire';
 	};
 
-	/**
-	 * Questionnaire setup
-	 * Using Questionnaire component
-	 * Questionnaire component is responsible for handling the questionnaire logic and rendering
-	 * We need to pass the questionnaire configuration and timestamp service
-	 */
-	const questionBase = [...gameQuestions, ...fisherYatesShuffle(questions), ...demoQuestions];
-
-	// const questionConfig = mockQuestions;
-	const beliefInventoryService = new BeliefInventoryService();
-	const thinkingStyleService = new ThinkingStyleService();
-	const questionnaireInterface = new TimestampQuestionnaireService(
-		userState,
-		beliefInventoryService,
-		thinkingStyleService
-	);
-
-	const createSearchParamResultUrl = (questionnaireResult: QuestionnaireScore) => {
-		if (!savedUserScore) {
-			throw new Error('Saved user score is not set');
-		}
-		// 'activelyOpenMindedThinking' | 'closeMindedThinking' | 'preferenceForIntuitiveThinking' | 'preferenceForRationalThinking';
-		const searchParams = new URLSearchParams();
-		searchParams.append('a', questionnaireResult.activelyOpenMindedThinking.toString());
-		searchParams.append('b', questionnaireResult.closeMindedThinking.toString());
-		searchParams.append('c', questionnaireResult.preferenceForIntuitiveThinking.toString());
-		searchParams.append('d', questionnaireResult.preferenceForRationalThinking.toString());
-		searchParams.append('s', savedUserScore.toString());
-		searchParams.append('ibiF1', questionnaireResult.beliefInventoryF1.toString());
-		searchParams.append('ibiF2', questionnaireResult.beliefInventoryF2.toString());
-		searchParams.append('ibiF3', questionnaireResult.beliefInventoryF3.toString());
-		return searchParams;
-	};
-
-	const createResultUrl = (questionnaireResult: QuestionnaireScore) => {
-		const searchParams = createSearchParamResultUrl(questionnaireResult);
-		return `result?${searchParams.toString()}`;
-	};
+	// Game evaluation first, then all 48 scale items shuffled together, demographics last.
+	const questionnaire = [...gameQuestions, ...fisherYatesShuffle([...questions]), ...demoQuestions];
+	const questionnaireService = new TimestampQuestionnaireService(userState);
 
 	const handleQuestionnaireSaved = () => {
-		const score = questionnaireInterface.lastScore;
-		if (!score) {
-			throw new Error('Score is not set');
+		const score = questionnaireService.lastScore;
+		if (!score || gameScore === null) {
+			throw new Error('Questionnaire or game score is missing');
 		}
-		const resultUrl = createResultUrl(score);
-		goto(resultUrl);
+		goto(`result?${createResultSearchParams(score, gameScore)}`);
 	};
 </script>
 
 {#if stage !== 'Experiment'}
-	<div class="max-w-screen-md flex flex-col justify-between items-center mx-auto min-h-screen">
-		<main class="h-full flex flex-col justify-center items-center w-full">
+	<div class="mx-auto flex min-h-screen max-w-screen-md flex-col items-center justify-between">
+		<main class="flex h-full w-full flex-1 flex-col items-center justify-center">
 			{#if stage === 'LanguagePick'}
-				<LanguagePick on:localeChange={handleLocaleChange} />
+				<LanguagePick on:localeChange={() => (stage = 'Info')} />
 			{:else if stage === 'Info'}
 				<Intro
 					on:startExperiment={() => (stage = 'Experiment')}
@@ -148,8 +74,8 @@
 				/>
 			{:else if stage === 'Questionnaire'}
 				<AppQuestionnaire
-					questions={questionBase}
-					questionsService={questionnaireInterface}
+					questions={questionnaire}
+					questionsService={questionnaireService}
 					on:questionnaireDone={handleQuestionnaireSaved}
 					on:questionnairePreliminaryEnd={handleQuestionnaireSaved}
 				/>
@@ -162,10 +88,3 @@
 {#if stage === 'Experiment' && $userState.userId && $userState.sessionId}
 	<Game {gameConfig} {timestampService} on:gameCompleteEnd={handleGameCompleteEnd} />
 {/if}
-
-<style>
-	main {
-		flex: 1;
-		flex-grow: 1;
-	}
-</style>

@@ -10,8 +10,6 @@
 	export let sideCColor: string = '#b572b5';
 	export let sideDColor: string = '#b572b5';
 	export let topColor: string = '#d995d9';
-	export let xRotation: number = 30;
-	export let zRotation: number = 0;
 
 	const gameState: GameStateStore = getContext('gameState');
 
@@ -47,7 +45,7 @@
 
 	let cssVarStyles = `--xLength:${xLength}px;--zLength:${zLength}px;--yLength:${yLength}px;--bottomColor:${bottomColor};--sideAColor:${sideAColor};--sideBColor:${sideBColor};--sideCColor:${sideCColor};--sideDColor:${sideDColor};--topColor:${topColor};`;
 
-	// True if in last BoxDecision round hasAmulet was set to true
+	// Keeps the amulet visible during the box decision of a round in which it was taken.
 	let wasAmuletActiveInThisRound: boolean = false;
 	$: if ($gameState.gameStage === 'BoxDecision') {
 		wasAmuletActiveInThisRound = $gameState.hasAmulet;
@@ -58,6 +56,8 @@
 	}
 </script>
 
+<!-- The game is played with a pointer only. -->
+<!-- svelte-ignore a11y-click-events-have-key-events a11y-no-static-element-interactions -->
 <div
 	class="main absolute top-4"
 	style={cssVarStyles}
@@ -271,17 +271,5 @@
 		height: var(--yLength);
 		background: rgba(0, 0, 0, 0.5);
 		filter: blur(10px);
-	}
-
-	@keyframes moving {
-		0% {
-			transform: translateZ(0px);
-		}
-		50% {
-			transform: translateZ(10px);
-		}
-		100% {
-			transform: translateZ(0px);
-		}
 	}
 </style>

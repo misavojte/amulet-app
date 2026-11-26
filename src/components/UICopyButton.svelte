@@ -21,12 +21,12 @@
 
 <button
 	on:click={handleClick}
-	class=" relative col-span-2 text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-full xl:text-lg text-sm py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800 items-center inline-flex justify-center px-7"
+	class=" relative col-span-2 inline-flex items-center justify-center rounded-full bg-blue-700 px-7 py-2.5 text-center text-sm font-medium text-white hover:bg-blue-800 focus:outline-none focus:ring-4 focus:ring-blue-300 xl:text-lg dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800"
 >
 	<span class:opacity-0={copiedActivated}>{textCopy}</span>
-	<span class="inline-flex items-center absolute" class:hidden={!copiedActivated}>
+	<span class="absolute inline-flex items-center" class:hidden={!copiedActivated}>
 		<svg
-			class="w-3 h-3 text-white me-1.5"
+			class="me-1.5 h-3 w-3 text-white"
 			aria-hidden="true"
 			xmlns="http://www.w3.org/2000/svg"
 			fill="none"

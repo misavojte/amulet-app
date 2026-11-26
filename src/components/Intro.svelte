@@ -1,49 +1,22 @@
-<!-- src/components/ConsentForm.svelte -->
+<!-- Informed consent. The experiment starts only after the participant agrees. -->
 <script lang="ts">
 	import { _ } from 'svelte-i18n';
-	import Button from './UIButton.svelte';
 	import { createEventDispatcher } from 'svelte';
-	import { onMount } from 'svelte';
-	// import IntroEstimator from './IntroEstimator.svelte'; // Uncomment if needed
-
-	let isReady = true;
-	let revealMore = false;
+	import Button from './UIButton.svelte';
 
 	export let rounds = 15;
 
+	// The data-processing consent is revealed after the participant has read the first part.
+	let revealMore = false;
+
 	const dispatch = createEventDispatcher();
-
-	const handleClick = () => {
-		if (!isReady) return;
-		dispatch('startExperiment');
-	};
-
-	const setExperiment = async () => {
-		// Implement your experiment setup logic here
-		/*
-        const user = await getAuthAnonymousUser();
-        const fourRandomDigits = Math.floor(1000 + Math.random() * 9000);
-        experimentStore.set({
-          participant: user,
-          session: Date.now() + "-" + fourRandomDigits,
-          events: [],
-        });
-        isReady = true;
-        */
-	};
-
-	onMount(() => {
-		setExperiment();
-	});
 </script>
 
 <div class="my-12 lg:text-lg">
-	<!-- Title -->
-	<h1 class="text-3xl font-bold mb-6 text-center">
+	<h1 class="mb-6 text-center text-3xl font-bold">
 		{$_('informedConsent.title')}
 	</h1>
 
-	<!-- Participation Consent Section -->
 	<section class="mb-8">
 		<p class="mb-4 text-justify">
 			{$_('informedConsent.participation_consent.consent_statement')}
@@ -65,9 +38,8 @@
 		</p>
 	</section>
 
-	<!-- Participant Rights and Protection Section -->
 	<section class="mb-8">
-		<h2 class="text-2xl font-semibold mb-4">
+		<h2 class="mb-4 text-2xl font-semibold">
 			{$_('informedConsent.participant_rights_and_protection.information_protection_title')}
 		</h2>
 		<p class="mb-4 text-justify">
@@ -84,9 +56,8 @@
 		</p>
 	</section>
 
-	<!-- Potential Risks and Minimization Section -->
 	<section class="mb-8">
-		<h2 class="text-2xl font-semibold mb-4">
+		<h2 class="mb-4 text-2xl font-semibold">
 			{$_('informedConsent.potential_risks_and_minimization.risk_statement')}
 		</h2>
 		<p class="mb-4 text-justify">
@@ -94,9 +65,8 @@
 		</p>
 	</section>
 
-	<!-- Proceed Button -->
 	{#if !revealMore}
-		<div class="flex justify-center mb-8">
+		<div class="mb-8 flex justify-center">
 			<Button
 				text={$_('informedConsent.continue')}
 				on:click={() => {
@@ -106,16 +76,15 @@
 		</div>
 	{/if}
 
-	<!-- Personal Data Processing Consent Section -->
 	{#if revealMore}
 		<section class="mb-8">
-			<h2 class="text-2xl font-semibold mb-4">
+			<h2 class="mb-4 text-2xl font-semibold">
 				{$_('informedConsent.personal_data_processing_consent.processing_consent_title')}
 			</h2>
 			<p class="mb-4 text-justify">
 				{$_('informedConsent.personal_data_processing_consent.consent_declaration')}
 			</p>
-			<ul class="list-disc list-inside mb-4">
+			<ul class="mb-4 list-inside list-disc">
 				<li>{$_('informedConsent.personal_data_processing_consent.personal_data_type_1')}</li>
 				<li>{$_('informedConsent.personal_data_processing_consent.personal_data_type_2')}</li>
 				<li>{$_('informedConsent.personal_data_processing_consent.personal_data_type_3')}</li>
@@ -127,10 +96,10 @@
 				{$_('informedConsent.personal_data_processing_consent.withdrawal_statement')}
 			</p>
 
-			<h2 class="text-2xl font-semibold mb-4">
+			<h2 class="mb-4 text-2xl font-semibold">
 				{$_('informedConsent.gdpr_rights.rights_statement')}
 			</h2>
-			<ul class="list-disc list-inside mb-4">
+			<ul class="mb-4 list-inside list-disc">
 				<li>{$_('informedConsent.gdpr_rights.right_1')}</li>
 				<li>{$_('informedConsent.gdpr_rights.right_2')}</li>
 				<li>{$_('informedConsent.gdpr_rights.right_3')}</li>
@@ -145,8 +114,7 @@
 			<div class="flex justify-center">
 				<Button
 					text={$_('informedConsent.agreeAndStart')}
-					on:click={handleClick}
-					disabled={!isReady}
+					on:click={() => dispatch('startExperiment')}
 				/>
 			</div>
 		</section>

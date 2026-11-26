@@ -4,24 +4,24 @@
 		"description": "Welcome to the Amulet Experiment! Your task is to find the treasure hidden in one of the boxes. You can purchase an amulet to increase your chances of success. Good luck!",
 		"load": "Loading..."
 	},
-    "box": {
-        "whichBox" : "Which box contains the treasure? Choose carefully!",
-        "won" : "Treasure! You earn {score} points! Right choice.",
-        "lost" : "Empty box. Try again...",
-        "whichBoxFirstRound" : "Welcome to the practice round. Your task is to find the box with the treasure.",
-        "wonFirstRound" : "Treasure found! In the real round, you would have earned {score} points."
-    },
-	"rules": {
-		"1" : "Your goal is to score as many points as possible.",
-        "2" : "In each round, you can score {score} points by guessing where the treasure is located.",
-        "3" : "There will be a total of {rounds} rounds.",
-        "4" : "Before each round, you have the option to obtain an amulet, which may increase your chances of success.",
-        "5" : "The amulet can be purchased for {price} points.",
-        "5Free" : "The amulet is available to you completely for free."
+	"box": {
+		"whichBox": "Which box contains the treasure? Choose carefully!",
+		"won": "Treasure! You earn {score} points! Right choice.",
+		"lost": "Empty box. Try again...",
+		"whichBoxFirstRound": "Welcome to the practice round. Your task is to find the box with the treasure.",
+		"wonFirstRound": "Treasure found! In the real round, you would have earned {score} points."
 	},
-    "start": {
-        "start" : "Start"
-    },
+	"rules": {
+		"1": "Your goal is to score as many points as possible.",
+		"2": "In each round, you can score {score} points by guessing where the treasure is located.",
+		"3": "There will be a total of {rounds} rounds.",
+		"4": "Before each round, you have the option to obtain an amulet, which may increase your chances of success.",
+		"5": "The amulet can be purchased for {price} points.",
+		"5Free": "The amulet is available to you completely for free."
+	},
+	"start": {
+		"start": "Start"
+	},
 	"counter": {
 		"rounds": "Rounds remaining",
 		"score": "Current score"
@@ -33,665 +33,665 @@
 		"canBuyFree": "Click on the amulet to get it for free",
 		"cannotBuy": "You do not have enough points to obtain the amulet",
 		"cannotBuyFree": "You don't need points, the amulet is free",
-        "refuse": "I don't want the amulet"
+		"refuse": "I don't want the amulet"
 	},
 	"end": {
 		"title": "End of game",
 		"repeat": "Play again",
-        "noRepeat": "Complete a short questionnaire, and you'll instantly see a chart revealing something new about yourself. You might be surprised."
+		"noRepeat": "Complete a short questionnaire, and you'll instantly see a chart revealing something new about yourself. You might be surprised."
 	},
-    "footer": {
-        "text": "The application is part of the dissertation research of Mgr. Markéta Muczková at Palacký University Olomouc. For any inquiries, please contact:"
-    },
-    "questionnaire": {
-        "next" : "Next question",
-        "back" : "Previous question",
-        "submitValue" : "Confirm the answer"
-    },
-    "informedConsent": {
-        "title": "Informed Consent for Participation in Research",
-        "participation_consent": {
-            "consent_statement": "I agree to participate in the research titled \"Decision Making Processes,\" which is part of a research dissertation.",
-            "research_goal": "The aim of the research is to clarify the decision-making processes of participants using visual interactive stimuli.",
-            "experiment_principle": "The principle of the experiment is that participants will be presented with two boxes. The objective for the participants is to guess which box contains the treasure. The selection of the box is made by clicking with the mouse. Before selecting a box, an amulet can be obtained, which may increase the chance of winning. Participants are tasked with collecting the highest number of points over {rounds} rounds.",
-            "post_experiment_info": "After completing the questionnaire, you will discover your predominant thinking style and additional details. Finally, you’ll gain access to interactive graphs that will clearly present your results and allow for comparison with others.",
-            "duration": "Total duration: 15 minutes"
-        },
-        "participant_rights_and_protection": {
-            "information_protection_title": "Participants’ Information and Protection of Their Rights:",
-            "data_storage": "All data will be stored in a secure repository. Each participant is identified by an anonymization code. Anonymized data from the research will be used to write a scholarly article and dissertation.",
-            "withdrawal_right": "Participants have the right to withdraw from the research and request the deletion of their data, but no later than 30 days from the data collection.",
-            "responsible_person": "Responsible Person: Mgr. Markéta Muczková",
-            "contact": "Contact: marketa@muczkova.com"
-        },
-        "potential_risks_and_minimization": {
-            "risk_statement": "Potential Risks and Minimization:",
-            "potential_risks": "Potential risks include data theft or leakage, which will be minimized by storing data within the secure university network and prohibiting the disclosure of information."
-        },
-        "personal_data_processing_consent": {
-            "processing_consent_title": "Consent for Processing Personal Data",
-            "consent_declaration": "I hereby give consent to researcher Mgr. Markéta Muczková from the CO-LAB Cognitive Laboratory based in Olomouc, tř. Svobody 26, IČ: 61989592 (hereinafter \"controller\"), to process the following personal data in accordance with Regulation No. 679/2016 on the protection of personal data of natural persons (hereinafter \"GDPR\"):",
-            "personal_data_type_1": "Questionnaire data (including gender, age)",
-            "personal_data_type_2": "Data from the interactive research",
-            "personal_data_type_3": "Email (if provided)",
-            "data_processing_purpose": "These personal data are necessary for the purpose of the research. The data will be processed by the controller for the time necessary to fulfill the purpose or until consent is withdrawn.",
-            "withdrawal_statement": "I give explicit consent to the above-mentioned processing. Consent can be withdrawn at any time by sending an email to the contact email marketa@muczkova.com."
-        },
-        "gdpr_rights": {
-            "rights_statement": "According to GDPR, you have the right to:",
-            "right_1": "Withdraw consent",
-            "right_2": "Request information on what personal data we process",
-            "right_3": "Request an explanation regarding the processing of personal data",
-            "right_4": "Request access to this data",
-            "right_5": "Request correction, deletion of personal data, restriction of processing, and raise an objection to processing"
-        },
-        "final_declaration": {
-            "declaration": "I declare that I have been sufficiently informed about the research and its objectives, understand the possible risks and the rights I have. I agree to participate in this research under the above-mentioned conditions and consent to the processing of personal data."
-        },
-        "agreeAndStart": "I Agree and Proceed",
-        "continue": "Continue"
-    },
-    "result": {
-        "title" : "Results of the Amulet Experiment",
-        "description" : "Thank you for participating in the experiment. Below you can see the results of the experiment and your score.",
-        "thinkingstyle" : {
-            "title" : "Thinking styles"
-        },
-        "beliefinventory" : {
-            "title" : "Belief patterns"
-        },
-        "combined" : {
-            "title" : "Combined Results",
-            "description" : "The graph reflects various thinking styles and beliefs that together shape decision-making processes. Open-mindedness brings flexibility, while close-mindedness ensures stability. An intuitive approach accelerates decision-making, whereas effortful thinking slows it down but makes it more thorough. Beliefs in supernatural forces and spiritual influences affect outcome expectations, while belief in the influence of thoughts on reality can strengthen confidence in one's decisions. The graph shows the extent to which these factors influence decision-making."
-        },
-        "a" : {
-            "title" : "Open-Minded Thinking",
-            "description" : "Reflects the tendency to consider multiple perspectives and the willingness to change opinions when presented with new information. High scores indicate a preference for questioning assumptions and seeking out evidence before making decisions."
-        },
-        "b" : {
-            "title" : "Close-Minded Thinking",
-            "description" : "Indicates a tendency to adhere to established beliefs and resist considering alternative viewpoints. High scores reflect a preference for consistency and stability in thinking, with less inclination to challenge existing beliefs."
-        },
-        "c" : {
-            "title" : "Intuitive Thinking",
-            "description" : "Describes reliance on instinct, gut feelings, and immediate impressions when making decisions. Higher scores suggest comfort with quick judgments without extensive deliberation."
-        },
-        "d" : {
-            "title" : "Effortful Thinking",
-            "description" : "Reflects an inclination toward careful, reflective, and analytical thinking when faced with decisions. Higher scores indicate enjoyment of thoroughly evaluating situations before reaching a conclusion, favoring a more deliberate approach."
-        },
-        "s" : {
-            "title" : "Score Earned",
-            "description" : "Your score is {score}. The higher the score, the better your performance in the experiment.",
-            "you": "Your score",
-            "average": "Average score",
-            "best": "Best score"
-        },
-        "ibiF1" : {
-            "title" : "Magical Beliefs",
-            "description" : "Reflects belief in supernatural forces or phenomena, such as luck, fate, or mystical powers. Higher scores suggest a belief that outcomes may be influenced by forces beyond the natural world."
-        },
-        "ibiF2" : {
-            "title" : "Spiritual Connection",
-            "description" : "Indicates belief in non-material or transcendent experiences. Higher scores suggest a focus on spiritual dimensions, such as connection to a higher power or the belief in personal spiritual growth."
-        },
-        "ibiF3" : {
-            "title" : "Mind-Impact Belief",
-            "description" : "Reflects the belief that thoughts and emotions can influence reality, or that thinking about an action is equivalent to performing it. Higher scores suggest a perception that internal mental states or thoughts have a direct impact on real-world events and outcomes."
-        },
-        "share" : {
-            "title" : "Share Your Results",
-            "description" : "Curious to see how your beliefs and thinking styles compare with those of your friends and family? Share your results and invite them to take the experiment—discover who thinks alike and who surprises you!",
-            "copyResult" : "Copy the results link",
-            "copyExperiment" : "Copy link to experiment",
-            "copied" : "Copied!"
-        }
-    },
-    "questions": {
-        "Q1IBI": {
-            "question" : "I do something special to prevent bad luck.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q2IBI": {
-            "question" : "I avoid unlucky numbers.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q3IBI": {
-            "question" : "Magic causes miracles to happen. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q4IBI": {
-            "question" : "Magical forces have impacted on my life. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" :"Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q5IBI": {
-            "question" : "Most things that happen to us are the result of fate.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q6IBI": {
-            "question" : "I sometimes perform special rituals for protection.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q7IBI": {
-            "question" : "It is not possible to cast a magic spell. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q8IBI": {
-            "question" : "Good luck charms do not work.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q9IBI": {
-            "question" : "I believe in magic.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q10IBI": {
-            "question" : "You should never tempt fate.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q11IBI": {
-            "question" : "I do not believe in a spiritual presence. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q12IBI": {
-            "question" : "I believe in a higher power or God. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q13IBI": {
-            "question" : "The soul does not continue to exist after death.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q14IBI": {
-            "question" : "I believe guardian angels or other spiritual forces protect me.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q15IBI": {
-            "question" : "It is just a matter of time until science can explain everything. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q16IBI": {
-            "question" : "There is an invisible force guiding us all.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q17IBI": {
-            "question" : "Science is the key to understanding how things happen.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q18IBI": {
-            "question" : "I use prayer to ward off misfortune.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q19IBI": {
-            "question" : "Life is nothing more than a series of random events. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q20IBI": {
-            "question" : "If I think too much about something it will happen. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q21IBI": {
-            "question" : "If I think too much about something bad, it will happen.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q22IBI": {
-            "question" : "My thoughts alone can alter reality.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q23IBI": {
-            "question" : "Sometimes I get a feeling that something is going to happen, before it happens.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q24IBI": {
-            "question" : "I have sometimes changed my plans because I had a bad feeling.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q1TS": {
-            "question" : "It is important to be loyal to your beliefs even when evidence is brought to bear against them.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q2TS": {
-            "question" : "Whether something feels true is more important than evidence.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q3TS": {
-            "question" : "Just because evidence conflicts with my current beliefs does not mean my beliefs are wrong.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q4TS": {
-            "question" : "There may be evidence that goes against what you believe but that does not mean you have to change your beliefs.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q5TS": {
-            "question" : "Even if there is concrete evidence against what you believe to be true, it is OK to maintain cherished beliefs.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q6TS": {
-            "question": "What you believe to be true is more important than evidence to the contrary, regardless of the subject.",
-            "options": {
-                "1": "Strongly disagree",
-                "2": "Disagree",
-                "3": "Neither agree nor disagree",
-                "4": "Agree",
-                "5": "Strongly agree"
-            }
-        },
-        "Q7TS": {
-            "question" : "I think there are many wrong ways, but only one right way, to almost anything.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q8TS": {
-            "question" : "In my experience, the truth is often black and white.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q9TS": {
-            "question" : "Truth is never relative.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q10TS": {
-            "question" : "The truth does not change.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q11TS": {
-            "question" : "Either something is true or it is false, there is nothing in-between.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q12TS": {
-            "question" : "There is no middle ground between what is true and what is false.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q13TS": {
-            "question" : "I like to rely on my intuitive impressions.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q14TS": {
-            "question" : "I believe in trusting my hunches.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q15TS": {
-            "question" : "When I make decisions, I tend to rely on my intuition.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q16TS": {
-            "question" : "Using my “gut-feelings” usually works well for me in figuring out problems in my life.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q17TS": {
-            "question" : "Intuition is the best guide in making decisions.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q18TS": {
-            "question" : "I often go by my instincts when deciding on a course of action.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q19TS": {
-            "question" : "I’m not that good at figuring out complicated problems.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q20TS": {
-            "question" : "Thinking is not my idea of an enjoyable activity.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q21TS": {
-            "question" : "I try to avoid situations that require thinking in depth about something. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q22TS": {
-            "question" : "I am not a very analytical thinker. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q23TS": {
-            "question" : "Reasoning things out carefully is not one of my strong points. ",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "Q24TS": {
-            "question" : "Thinking hard and for a long time about something gives me little satisfaction.",
-            "options" : {
-                "1" : "Strongly disagree",
-                "2" : "Disagree",
-                "3" : "Neither agree nor disagree",
-                "4" : "Agree",
-                "5" : "Strongly agree"
-            }
-        },
-        "age": {
-            "question" : "What is your age?"
-        },
-        "gender": {
-            "question" : "What is your gender?",
-            "options" : {
-                "F" : "Female",
-                "M" : "Male",
-                "O" : "Other",
-                "N" : "I prefer not to say"
-            }
-        },
-        "QamuletEffect": {
-            "question" : "To what extent do you think the amulet influenced your success?",
-            "options" : {
-                "1" : "None",
-                "2" : "Mild",
-                "3" : "Unsure",
-                "4" : "Significant",
-                "5" : "Extreme"
-            }
-        },
-        "QstrategyEffect": {
-            "question" : "To what extent do you think your game strategy influenced the outcome?",
-            "options" : {
-                "1" : "None",
-                "2" : "Slightly",
-                "3" : "Unsure",
-                "4" : "Significant",
-                "5" : "Extreme"
-            }
-        },
-        "QchanceEffect": {
-            "question" : "What portion of success do you attribute to chance?",
-            "options" : {
-                "1" : "None",
-                "2" : "Mild",
-                "3" : "Unsure",
-                "4" : "Significant",
-                "5" : "Extreme"
-            }
-        },
-        "QlikeExperience": {
-            "question" : "How much did you enjoy this experience?",
-            "options" : {
-                "1" : "Not at all",
-                "2" : "Rather disliked",
-                "3" : "Neutral",
-                "4" : "Rather liked",
-                "5" : "Very much"
-            }
-        },
-        "QfrustrationLevel": {
-            "question" : "How frustrating was this experience for you?",
-            "options" : {
-                "1" : "Not at all",
-                "2" : "Mildly",
-                "3" : "Neutral",
-                "4" : "Significantly",
-                "5" : "Extreme"
-            }
-        },
-        "email": {
-            "question" : "When an article from the research is published in a scholarly journal, we can send it to your email"
-        }
-    }
+	"footer": {
+		"text": "The application is part of the dissertation research of Mgr. Markéta Muczková at Palacký University Olomouc. For any inquiries, please contact:"
+	},
+	"questionnaire": {
+		"next": "Next question",
+		"back": "Previous question",
+		"submitValue": "Confirm the answer"
+	},
+	"informedConsent": {
+		"title": "Informed Consent for Participation in Research",
+		"participation_consent": {
+			"consent_statement": "I agree to participate in the research titled \"Decision Making Processes,\" which is part of a research dissertation.",
+			"research_goal": "The aim of the research is to clarify the decision-making processes of participants using visual interactive stimuli.",
+			"experiment_principle": "The principle of the experiment is that participants will be presented with two boxes. The objective for the participants is to guess which box contains the treasure. The selection of the box is made by clicking with the mouse. Before selecting a box, an amulet can be obtained, which may increase the chance of winning. Participants are tasked with collecting the highest number of points over {rounds} rounds.",
+			"post_experiment_info": "After completing the questionnaire, you will discover your predominant thinking style and additional details. Finally, you’ll gain access to interactive graphs that will clearly present your results and allow for comparison with others.",
+			"duration": "Total duration: 15 minutes"
+		},
+		"participant_rights_and_protection": {
+			"information_protection_title": "Participants’ Information and Protection of Their Rights:",
+			"data_storage": "All data will be stored in a secure repository. Each participant is identified by an anonymization code. Anonymized data from the research will be used to write a scholarly article and dissertation.",
+			"withdrawal_right": "Participants have the right to withdraw from the research and request the deletion of their data, but no later than 30 days from the data collection.",
+			"responsible_person": "Responsible Person: Mgr. Markéta Muczková",
+			"contact": "Contact: marketa@muczkova.com"
+		},
+		"potential_risks_and_minimization": {
+			"risk_statement": "Potential Risks and Minimization:",
+			"potential_risks": "Potential risks include data theft or leakage, which will be minimized by storing data within the secure university network and prohibiting the disclosure of information."
+		},
+		"personal_data_processing_consent": {
+			"processing_consent_title": "Consent for Processing Personal Data",
+			"consent_declaration": "I hereby give consent to researcher Mgr. Markéta Muczková from the CO-LAB Cognitive Laboratory based in Olomouc, tř. Svobody 26, IČ: 61989592 (hereinafter \"controller\"), to process the following personal data in accordance with Regulation No. 679/2016 on the protection of personal data of natural persons (hereinafter \"GDPR\"):",
+			"personal_data_type_1": "Questionnaire data (including gender, age)",
+			"personal_data_type_2": "Data from the interactive research",
+			"personal_data_type_3": "Email (if provided)",
+			"data_processing_purpose": "These personal data are necessary for the purpose of the research. The data will be processed by the controller for the time necessary to fulfill the purpose or until consent is withdrawn.",
+			"withdrawal_statement": "I give explicit consent to the above-mentioned processing. Consent can be withdrawn at any time by sending an email to the contact email marketa@muczkova.com."
+		},
+		"gdpr_rights": {
+			"rights_statement": "According to GDPR, you have the right to:",
+			"right_1": "Withdraw consent",
+			"right_2": "Request information on what personal data we process",
+			"right_3": "Request an explanation regarding the processing of personal data",
+			"right_4": "Request access to this data",
+			"right_5": "Request correction, deletion of personal data, restriction of processing, and raise an objection to processing"
+		},
+		"final_declaration": {
+			"declaration": "I declare that I have been sufficiently informed about the research and its objectives, understand the possible risks and the rights I have. I agree to participate in this research under the above-mentioned conditions and consent to the processing of personal data."
+		},
+		"agreeAndStart": "I Agree and Proceed",
+		"continue": "Continue"
+	},
+	"result": {
+		"title": "Results of the Amulet Experiment",
+		"description": "Thank you for participating in the experiment. Below you can see the results of the experiment and your score.",
+		"thinkingstyle": {
+			"title": "Thinking styles"
+		},
+		"beliefinventory": {
+			"title": "Belief patterns"
+		},
+		"combined": {
+			"title": "Combined Results",
+			"description": "The graph reflects various thinking styles and beliefs that together shape decision-making processes. Open-mindedness brings flexibility, while close-mindedness ensures stability. An intuitive approach accelerates decision-making, whereas effortful thinking slows it down but makes it more thorough. Beliefs in supernatural forces and spiritual influences affect outcome expectations, while belief in the influence of thoughts on reality can strengthen confidence in one's decisions. The graph shows the extent to which these factors influence decision-making."
+		},
+		"a": {
+			"title": "Open-Minded Thinking",
+			"description": "Reflects the tendency to consider multiple perspectives and the willingness to change opinions when presented with new information. High scores indicate a preference for questioning assumptions and seeking out evidence before making decisions."
+		},
+		"b": {
+			"title": "Close-Minded Thinking",
+			"description": "Indicates a tendency to adhere to established beliefs and resist considering alternative viewpoints. High scores reflect a preference for consistency and stability in thinking, with less inclination to challenge existing beliefs."
+		},
+		"c": {
+			"title": "Intuitive Thinking",
+			"description": "Describes reliance on instinct, gut feelings, and immediate impressions when making decisions. Higher scores suggest comfort with quick judgments without extensive deliberation."
+		},
+		"d": {
+			"title": "Effortful Thinking",
+			"description": "Reflects an inclination toward careful, reflective, and analytical thinking when faced with decisions. Higher scores indicate enjoyment of thoroughly evaluating situations before reaching a conclusion, favoring a more deliberate approach."
+		},
+		"s": {
+			"title": "Score Earned",
+			"description": "Your score is {score}. The higher the score, the better your performance in the experiment.",
+			"you": "Your score",
+			"average": "Average score",
+			"best": "Best score"
+		},
+		"ibiF1": {
+			"title": "Magical Beliefs",
+			"description": "Reflects belief in supernatural forces or phenomena, such as luck, fate, or mystical powers. Higher scores suggest a belief that outcomes may be influenced by forces beyond the natural world."
+		},
+		"ibiF2": {
+			"title": "Spiritual Connection",
+			"description": "Indicates belief in non-material or transcendent experiences. Higher scores suggest a focus on spiritual dimensions, such as connection to a higher power or the belief in personal spiritual growth."
+		},
+		"ibiF3": {
+			"title": "Mind-Impact Belief",
+			"description": "Reflects the belief that thoughts and emotions can influence reality, or that thinking about an action is equivalent to performing it. Higher scores suggest a perception that internal mental states or thoughts have a direct impact on real-world events and outcomes."
+		},
+		"share": {
+			"title": "Share Your Results",
+			"description": "Curious to see how your beliefs and thinking styles compare with those of your friends and family? Share your results and invite them to take the experiment—discover who thinks alike and who surprises you!",
+			"copyResult": "Copy the results link",
+			"copyExperiment": "Copy link to experiment",
+			"copied": "Copied!"
+		}
+	},
+	"questions": {
+		"Q1IBI": {
+			"question": "I do something special to prevent bad luck.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q2IBI": {
+			"question": "I avoid unlucky numbers.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q3IBI": {
+			"question": "Magic causes miracles to happen. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q4IBI": {
+			"question": "Magical forces have impacted on my life. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q5IBI": {
+			"question": "Most things that happen to us are the result of fate.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q6IBI": {
+			"question": "I sometimes perform special rituals for protection.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q7IBI": {
+			"question": "It is not possible to cast a magic spell. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q8IBI": {
+			"question": "Good luck charms do not work.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q9IBI": {
+			"question": "I believe in magic.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q10IBI": {
+			"question": "You should never tempt fate.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q11IBI": {
+			"question": "I do not believe in a spiritual presence. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q12IBI": {
+			"question": "I believe in a higher power or God. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q13IBI": {
+			"question": "The soul does not continue to exist after death.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q14IBI": {
+			"question": "I believe guardian angels or other spiritual forces protect me.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q15IBI": {
+			"question": "It is just a matter of time until science can explain everything. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q16IBI": {
+			"question": "There is an invisible force guiding us all.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q17IBI": {
+			"question": "Science is the key to understanding how things happen.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q18IBI": {
+			"question": "I use prayer to ward off misfortune.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q19IBI": {
+			"question": "Life is nothing more than a series of random events. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q20IBI": {
+			"question": "If I think too much about something it will happen. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q21IBI": {
+			"question": "If I think too much about something bad, it will happen.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q22IBI": {
+			"question": "My thoughts alone can alter reality.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q23IBI": {
+			"question": "Sometimes I get a feeling that something is going to happen, before it happens.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q24IBI": {
+			"question": "I have sometimes changed my plans because I had a bad feeling.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q1TS": {
+			"question": "It is important to be loyal to your beliefs even when evidence is brought to bear against them.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q2TS": {
+			"question": "Whether something feels true is more important than evidence.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q3TS": {
+			"question": "Just because evidence conflicts with my current beliefs does not mean my beliefs are wrong.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q4TS": {
+			"question": "There may be evidence that goes against what you believe but that does not mean you have to change your beliefs.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q5TS": {
+			"question": "Even if there is concrete evidence against what you believe to be true, it is OK to maintain cherished beliefs.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q6TS": {
+			"question": "What you believe to be true is more important than evidence to the contrary, regardless of the subject.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q7TS": {
+			"question": "I think there are many wrong ways, but only one right way, to almost anything.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q8TS": {
+			"question": "In my experience, the truth is often black and white.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q9TS": {
+			"question": "Truth is never relative.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q10TS": {
+			"question": "The truth does not change.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q11TS": {
+			"question": "Either something is true or it is false, there is nothing in-between.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q12TS": {
+			"question": "There is no middle ground between what is true and what is false.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q13TS": {
+			"question": "I like to rely on my intuitive impressions.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q14TS": {
+			"question": "I believe in trusting my hunches.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q15TS": {
+			"question": "When I make decisions, I tend to rely on my intuition.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q16TS": {
+			"question": "Using my “gut-feelings” usually works well for me in figuring out problems in my life.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q17TS": {
+			"question": "Intuition is the best guide in making decisions.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q18TS": {
+			"question": "I often go by my instincts when deciding on a course of action.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q19TS": {
+			"question": "I’m not that good at figuring out complicated problems.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q20TS": {
+			"question": "Thinking is not my idea of an enjoyable activity.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q21TS": {
+			"question": "I try to avoid situations that require thinking in depth about something. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q22TS": {
+			"question": "I am not a very analytical thinker. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q23TS": {
+			"question": "Reasoning things out carefully is not one of my strong points. ",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"Q24TS": {
+			"question": "Thinking hard and for a long time about something gives me little satisfaction.",
+			"options": {
+				"1": "Strongly disagree",
+				"2": "Disagree",
+				"3": "Neither agree nor disagree",
+				"4": "Agree",
+				"5": "Strongly agree"
+			}
+		},
+		"age": {
+			"question": "What is your age?"
+		},
+		"gender": {
+			"question": "What is your gender?",
+			"options": {
+				"F": "Female",
+				"M": "Male",
+				"O": "Other",
+				"N": "I prefer not to say"
+			}
+		},
+		"QamuletEffect": {
+			"question": "To what extent do you think the amulet influenced your success?",
+			"options": {
+				"1": "None",
+				"2": "Mild",
+				"3": "Unsure",
+				"4": "Significant",
+				"5": "Extreme"
+			}
+		},
+		"QstrategyEffect": {
+			"question": "To what extent do you think your game strategy influenced the outcome?",
+			"options": {
+				"1": "None",
+				"2": "Slightly",
+				"3": "Unsure",
+				"4": "Significant",
+				"5": "Extreme"
+			}
+		},
+		"QchanceEffect": {
+			"question": "What portion of success do you attribute to chance?",
+			"options": {
+				"1": "None",
+				"2": "Mild",
+				"3": "Unsure",
+				"4": "Significant",
+				"5": "Extreme"
+			}
+		},
+		"QlikeExperience": {
+			"question": "How much did you enjoy this experience?",
+			"options": {
+				"1": "Not at all",
+				"2": "Rather disliked",
+				"3": "Neutral",
+				"4": "Rather liked",
+				"5": "Very much"
+			}
+		},
+		"QfrustrationLevel": {
+			"question": "How frustrating was this experience for you?",
+			"options": {
+				"1": "Not at all",
+				"2": "Mildly",
+				"3": "Neutral",
+				"4": "Significantly",
+				"5": "Extreme"
+			}
+		},
+		"email": {
+			"question": "When an article from the research is published in a scholarly journal, we can send it to your email"
+		}
+	}
 }

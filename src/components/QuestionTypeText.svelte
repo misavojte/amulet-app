@@ -21,7 +21,7 @@
 
 <Question questionText={question.headingText} isRequired={question.required}>
 	<form
-		class="flex flex-col gap-4 w-full items-center"
+		class="flex w-full flex-col items-center gap-4"
 		on:submit|preventDefault={handleOptionChange}
 	>
 		{#if question.type === 'text'}
@@ -29,7 +29,7 @@
 				type="text"
 				id={question.id}
 				name={question.id}
-				class="border-2 border-gray-300 rounded-lg p-4 w-96 max-w-full"
+				class="w-96 max-w-full rounded-lg border-2 border-gray-300 p-4"
 				required={question.required}
 				bind:value
 			/>
@@ -38,7 +38,7 @@
 				type="email"
 				id={question.id}
 				name={question.id}
-				class="border-2 border-gray-300 rounded-lg p-4 w-96 max-w-full"
+				class="w-96 max-w-full rounded-lg border-2 border-gray-300 p-4"
 				required={question.required}
 				bind:value
 			/>
@@ -47,7 +47,7 @@
 				type="number"
 				id={question.id}
 				name={question.id}
-				class="border-2 border-gray-300 rounded-lg p-4 w-96 max-w-full"
+				class="w-96 max-w-full rounded-lg border-2 border-gray-300 p-4"
 				required={question.required}
 				bind:value
 			/>
@@ -55,7 +55,7 @@
 		<input
 			type="submit"
 			value={question.confirmText}
-			class="bg-blue-500 text-white rounded-lg w-fit mx-auto p-4 mt-4 cursor-pointer"
+			class="mx-auto mt-4 w-fit cursor-pointer rounded-lg bg-blue-500 p-4 text-white"
 		/>
 	</form>
 </Question>

@@ -1,51 +1,35 @@
-import type { ITimestampQuestionAmuletService } from "$lib/interfaces/IQuestionAmulet";
-import type { QuestionnaireScore } from "$lib/interfaces/IQuestionAmulet";
+import type {
+	ITimestampQuestionAmuletService,
+	QuestionnaireScore
+} from '$lib/interfaces/IQuestionAmulet';
+import { scoreAnswers } from '$lib/scoring';
 
+/** Scores answers locally and prints them to the console. Used by /mock/questionnaire. */
 export class MockTimestampQuestionnaireService implements ITimestampQuestionAmuletService {
+	lastScore: QuestionnaireScore | null = null;
 
-    lastScore: QuestionnaireScore | null = null;
-    async startQuestions(): Promise<void> {
-        setTimeout(() => {
-            console.log('Questionnaire started successfully!');
-        }, 1000);
-    }
+	async startQuestions(): Promise<void> {
+		console.info('Questionnaire started');
+	}
 
-    async saveTimestampQuestion(question: string, answer: string): Promise<void> {
-        setTimeout(() => {
-            console.log('TimestampQuestionnaire saved successfully!', question, answer);
-        }, 1000);
-    }
+	async saveTimestampQuestion(question: string, answer: string): Promise<void> {
+		console.info('Answer', question, answer);
+	}
 
-    getScore(data: { id: string; value: string; }[]): QuestionnaireScore {
-        void data;
-        const result = {
-            userId: 'mockUserId',
-            sessionId: 'mockSessionId',
-            timestamp: Date.now(),
-            beliefInventoryF1: 0,
-            beliefInventoryF2: 0,
-            beliefInventoryF3: 0,
-            activelyOpenMindedThinking: 0,
-            preferenceForIntuitiveThinking: 0,
-            preferenceForRationalThinking: 0,
-            closeMindedThinking: 0,
-        };
-        this.lastScore = result;
-        return result;
-    }
+	getScore(data: { id: string; value: string }[]): QuestionnaireScore {
+		const { beliefInventory, thinkingStyle, otherAnswers } = scoreAnswers(data);
+		this.lastScore = {
+			...beliefInventory,
+			...thinkingStyle,
+			...otherAnswers,
+			userId: 'mock-user',
+			sessionId: 'mock-session',
+			timestamp: Date.now()
+		};
+		return this.lastScore;
+	}
 
-    async saveQuestions(data: {
-            id: string;
-            value: string;
-            required: boolean;
-        }[]
-    ): Promise<void> {
-        return new Promise((resolve) => {
-            setTimeout(() => {
-                console.log('Questionnaire saved successfully!', this.getScore(data));
-                resolve();
-            }
-            , 1000);
-        });
-    }
+	async saveQuestions(data: { id: string; value: string }[]): Promise<void> {
+		console.info('Questionnaire score', this.getScore(data));
+	}
 }

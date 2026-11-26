@@ -9,12 +9,12 @@
 	export let timestampService: ITimestampGameService;
 
 	const service = new GameScoreGetterServiceStore(gameStateStore);
-	console.warn(timestampService);
+	// The final score is stored as soon as the end screen appears.
 	timestampService.writeGameScore();
 </script>
 
 <div
-	class="max-w-screen-md w-96 h-72 flex flex-col justify-between items-center mx-auto aspect-[4/3]"
+	class="mx-auto flex aspect-[4/3] h-72 w-96 max-w-screen-md flex-col items-center justify-between"
 >
 	<ResultScorePlot {service} />
 </div>

@@ -3,7 +3,7 @@
 </script>
 
 <div class="rounded" in:fade={{ duration: 300 }} out:fade={{ duration: 300 }}>
-	<div class="flex items-center justify-center flex-col gap-8">
+	<div class="flex flex-col items-center justify-center gap-8">
 		<slot />
 	</div>
 </div>

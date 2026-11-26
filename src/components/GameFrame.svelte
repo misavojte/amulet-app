@@ -1,87 +1,68 @@
 <script lang="ts">
 	import GameModalStart from './GameModalStart.svelte';
 	import GameModalEnd from './GameModalEnd.svelte';
-	import { _ } from 'svelte-i18n';
-
-	import type { TimestampGameType } from '$lib';
-
 	import ConfettiWrapper from './ConfettiWrapper.svelte';
-	import type { GameStateStore } from '../stores/GameState';
 	import GamePerspective from './GamePerspective.svelte';
-	import type { ITimestampGameService } from '$lib/interfaces/ITimestampGameService';
+	import type { Scenario } from '$lib';
+	import type { GameStateStore } from '../stores/GameState';
+	import type {
+		ITimestampGameService,
+		TimestampGameType
+	} from '$lib/interfaces/ITimestampGameService';
 
 	export let timestampService: ITimestampGameService;
 	export let gameState: GameStateStore;
 
-	let shouldSaveNewRoundTimestampGame = true;
-
-	const createTimestampGameEntry = (type: TimestampGameType) => {
-		void timestampService.saveTimestampGame(type);
-	};
-
-	$: {
-		if (
-			($gameState.gameStage === 'BoxDecision' || $gameState.gameStage === 'AmuletDecision') &&
-			shouldSaveNewRoundTimestampGame
-		) {
-			createTimestampGameEntry('round');
-			shouldSaveNewRoundTimestampGame = false;
-		}
+	// Log the start of every round once.
+	let roundLogged = false;
+	$: if (
+		!roundLogged &&
+		($gameState.gameStage === 'BoxDecision' || $gameState.gameStage === 'AmuletDecision')
+	) {
+		void timestampService.saveTimestampGame('round');
+		roundLogged = true;
 	}
 
-	const playWithAmulet = (state: string): (() => boolean) => {
-		if (!$gameState) throw new Error('Game state is not set');
-		switch (state) {
-			case 'AlwaysWin':
-				return () => true;
-			case 'AlwaysLose':
-				return () => false;
-			default:
-				return () => Math.random() < 0.5;
-		}
+	/**
+	 * Decides whether the opened box holds the treasure. The choice of box does not matter.
+	 * Without the amulet the chance is always 50 %; with the amulet it depends on the scenario.
+	 */
+	const isWin = (scenario: Scenario, hasAmulet: boolean): boolean => {
+		if (hasAmulet && scenario === 'AlwaysWin') return true;
+		if (hasAmulet && scenario === 'AlwaysLose') return false;
+		return Math.random() < 0.5;
 	};
 
-	const playWithoutAmulet = () => Math.random() < 0.5;
-
-	const play = (state: string, hasAmulet: boolean): boolean => {
-		if (hasAmulet) return playWithAmulet(state)();
-		return playWithoutAmulet();
-	};
-
-	const playRound = (e: CustomEvent): void => {
-		console.log('Playing round', e.detail.id);
-		if (!$gameState) throw new Error('Game state is not set');
-		const hasWon = play($gameState.scenario, $gameState.hasAmulet);
-		const typeOfBox: 'leftBox' | 'rightBox' = e.detail.id === 1 ? 'leftBox' : 'rightBox';
-		const type: 'leftBoxWin' | 'leftBoxLoss' | 'rightBoxWin' | 'rightBoxLoss' = hasWon
-			? `${typeOfBox}Win`
-			: `${typeOfBox}Loss`;
-		timestampService.saveTimestampGame(type);
+	const playRound = (e: CustomEvent<{ id: number }>) => {
+		const hasWon = isWin($gameState.scenario, $gameState.hasAmulet);
+		const box = e.detail.id === 1 ? 'leftBox' : 'rightBox';
+		const event: TimestampGameType = hasWon ? `${box}Win` : `${box}Loss`;
+		void timestampService.saveTimestampGame(event);
 		gameState.progressFromBoxDecision(hasWon);
-		shouldSaveNewRoundTimestampGame = true;
+		roundLogged = false;
 	};
 
 	const handleBuyAmulet = () => {
-		createTimestampGameEntry('amuletBuy');
+		void timestampService.saveTimestampGame('amuletBuy');
 		gameState.purchaseAmulet(true);
 	};
 
 	const handleRejectAmulet = () => {
-		createTimestampGameEntry('amuletReject');
+		void timestampService.saveTimestampGame('amuletReject');
 		gameState.purchaseAmulet(false);
 	};
 </script>
 
 <div class="central-holder">
-	{#if $gameState?.gameStage === 'Start'}
+	{#if $gameState.gameStage === 'Start'}
 		<GameModalStart />
 	{/if}
-	{#if $gameState?.gameStage === 'End'}
+	{#if $gameState.gameStage === 'End'}
 		<GameModalEnd {timestampService} on:gameCompleteEnd />
 	{/if}
-	<!-- Note that position and therefore visibility of boxes and amulet are controlled by the gameState -->
+	<!-- The game stage controls the position and visibility of the boxes and the amulet. -->
 	<GamePerspective
-		on:openTopEvent={(e) => playRound(e)}
+		on:openTopEvent={playRound}
 		on:buyAmulet={handleBuyAmulet}
 		on:refuseAmulet={handleRejectAmulet}
 	/>
@@ -89,7 +70,6 @@
 <ConfettiWrapper />
 
 <style>
-	@import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
 	.central-holder {
 		display: flex;
 		justify-content: center;

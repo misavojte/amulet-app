@@ -1,4 +1,5 @@
 import '../styles.css';
-// This can be false if you're using a fallback (i.e. SPA mode)
+
+// Static site: all pages are prerendered and served from GitHub Pages.
 export const prerender = true;
 export const trailingSlash = 'always';

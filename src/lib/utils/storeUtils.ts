@@ -1,11 +1,6 @@
 import type { Writable } from 'svelte/store';
 
-// Define a generic type for the store
-type StoreType<T> = Writable<T>;
-
-// Define a generic type for the state
-type StateType<T> = T;
-
-export const updateState = <T>(state: StoreType<T>, updates: Partial<StateType<T>>) => {
-    state.update(currentState => ({ ...currentState, ...updates }));
-}
+/** Shallow-merges `updates` into the store value. */
+export const updateState = <T>(store: Writable<T>, updates: Partial<T>) => {
+	store.update((current) => ({ ...current, ...updates }));
+};

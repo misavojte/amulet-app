@@ -1,17 +1,23 @@
+export type BeliefInventorySubscale = 'F1' | 'F2' | 'F3';
+
 export interface IBeliefInventoryService {
-    saveBeliefInventory(id: string, value: string): boolean
-    getBeliefInventory(sessionId: string): BeliefInventoryResult;
+	/** Records one answer. Returns false if the item is not part of the inventory. */
+	saveBeliefInventory(id: string, value: string): boolean;
+	getBeliefInventory(): BeliefInventoryResult;
 }
 
-export interface BeliefInventoryElligibleQuestionnaireQuestion {
-    questionId: string;
-    isReversed: boolean;
-    subscale: 'F1' | 'F2' | 'F3' // F4 not included
-    weight: number;
+/** Scoring definition of one Illusory Beliefs Inventory (IBI) item. */
+export interface BeliefInventoryItem {
+	questionId: string;
+	isReversed: boolean;
+	subscale: BeliefInventorySubscale;
+	/** Factor loading; the item score is multiplied by it. */
+	weight: number;
 }
 
+/** Weighted sums per subscale. */
 export interface BeliefInventoryResult {
-    beliefInventoryF1: number;
-    beliefInventoryF2: number;
-    beliefInventoryF3: number;
+	beliefInventoryF1: number;
+	beliefInventoryF2: number;
+	beliefInventoryF3: number;
 }

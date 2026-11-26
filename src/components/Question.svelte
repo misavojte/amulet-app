@@ -3,16 +3,13 @@
 	export let isRequired: boolean = false;
 </script>
 
-<!-- Question.svelte -->
-<!-- The wrapping is not a form tag because it is better to have them in separate types for better control -->
-<div class="flex flex-col text-neutral-700 justify-center items-center gap-8 h-full grow">
-	<div class="text-xl xl:text-2xl 2xl:text-3xl font-bold text-center">
+<!-- Question heading; the slot holds the answer input. Each question type provides its own form. -->
+<div class="flex h-full grow flex-col items-center justify-center gap-8 text-neutral-700">
+	<div class="text-center text-xl font-bold xl:text-2xl 2xl:text-3xl">
 		{questionText}
 		{#if isRequired}
 			<span class="text-red-500">*</span>
 		{/if}
 	</div>
-	<slot>
-		<p class="text-neutral-500">This is the default slot content. No custom content provided.</p>
-	</slot>
+	<slot />
 </div>

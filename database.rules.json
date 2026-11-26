@@ -1,0 +1,28 @@
+	{
+		"rules": {
+			".read": false,
+			".write": false,
+			"game-configs": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"timestamps-game": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"game-scores": {
+				".read": true,
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"timestamps-questionnaire": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"questionnaire-scores": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"standalone-timestamps-questionnaire": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			},
+			"standalone-questionnaire-scores": {
+				"$id": { ".write": "auth != null && !data.exists()" }
+			}
+		}
+	}

@@ -1,3 +1,7 @@
+<!--
+	Shows questions one at a time. The participant moves on by answering; required questions
+	cannot be skipped with the Next button.
+-->
 <script lang="ts">
 	import { writable } from 'svelte/store';
 	import { fade, fly } from 'svelte/transition';
@@ -25,7 +29,6 @@
 	$: questionSingleArray = questions[$progressStore] ? [questions[$progressStore]] : [];
 
 	const handleOnInput = () => {
-		// Dispatch the event of the new value
 		dispatch('questionnaireAnswer', questionValues[$progressStore]);
 
 		const currentQuestion = questions[$progressStore];
@@ -56,7 +59,8 @@
 		progressStore.update((value) => value - 1);
 	};
 
-	$: lastChangeDirection = 1; // 1 for forward, -1 for backward
+	// Direction of the slide animation: 1 forward, -1 back.
+	let lastChangeDirection = 1;
 
 	const questionValues = questions.map((question) => {
 		return {
@@ -81,7 +85,7 @@
 
 	let shouldSkipBeDisabled = true;
 
-	progressStore.subscribe((value) => {
+	progressStore.subscribe(() => {
 		shouldSkipBeDisabled = shouldSkipBeDisabledFn();
 	});
 
@@ -91,20 +95,20 @@
 	});
 </script>
 
-<div class="w-full h-full flex flex-col gap-8 battery-layout px-2">
-	<div class="flex flex-col justify-center items-center row-span-2 w-full h-8">
+<div class="battery-layout flex h-full w-full flex-col gap-8 px-2">
+	<div class="row-span-2 flex h-8 w-full flex-col items-center justify-center">
 		{#if showProgress}
-			<div class="w-full flex justify-center items-center" transition:fade>
+			<div class="flex w-full items-center justify-center" transition:fade>
 				<LayoutProgress currentValue={$progressStore} maxValue={questions.length} />
 			</div>
 		{/if}
 	</div>
-	<div class="justify-center items-center relative grid grid-rows-1 grid-cols-1 grow">
+	<div class="relative grid grow grid-cols-1 grid-rows-1 items-center justify-center">
 		{#each questionSingleArray as question (question.id)}
 			<div
 				in:fly={{ delay: 500, x: inAnimationXValue() }}
 				out:fly={{ delay: 150, x: outAnimationXValue() }}
-				class="w-full top-0 left-0 h-full row-start-1 row-end-2 col-start-1 col-end-2 overflow-auto"
+				class="left-0 top-0 col-start-1 col-end-2 row-start-1 row-end-2 h-full w-full overflow-auto"
 			>
 				{#if question.type === 'text' || question.type === 'email' || question.type === 'number'}
 					<QuestionTypeText
@@ -136,16 +140,16 @@
 	</div>
 	<div class="h-8">
 		{#if showSkip}
-			<div class="flex justify-center items-center gap-4" transition:fade>
+			<div class="flex items-center justify-center gap-4" transition:fade>
 				<button
-					class="border-0 text-neutral-700 text-sm disabled:text-neutral-300 disabled:cursor-not-allowed transition-colors"
+					class="border-0 text-sm text-neutral-700 transition-colors disabled:cursor-not-allowed disabled:text-neutral-300"
 					on:click={handleGoBack}
 					disabled={$progressStore === 0}
 				>
 					{$_('questionnaire.back')}
 				</button>
 				<button
-					class="border-0 blue-button text-sm text-neutral-700 disabled:text-neutral-300 disabled:cursor-not-allowed transition-colors"
+					class="blue-button border-0 text-sm text-neutral-700 transition-colors disabled:cursor-not-allowed disabled:text-neutral-300"
 					on:click={handleOnInput}
 					disabled={shouldSkipBeDisabled}
 				>

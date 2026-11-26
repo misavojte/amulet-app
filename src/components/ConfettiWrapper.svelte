@@ -1,55 +1,54 @@
+<!-- Fires confetti from both bottom corners, in random order, after a winning round. -->
 <script lang="ts">
-    import { ConfettiCannon } from 'svelte-canvas-confetti';
-    import { tick } from 'svelte';
-    import { getContext } from 'svelte';
+	import { ConfettiCannon } from 'svelte-canvas-confetti';
+	import { getContext, tick } from 'svelte';
 	import type { GameStateStore } from '../stores/GameState';
 
-    let confettiActivation: Array<{id: number, type: 'left' | 'right'}> = [];
+	const SECOND_CANNON_DELAY = 800;
 
-    let confettiWrap;
-    let currentId = 0;
+	const gameState: GameStateStore = getContext('gameState');
 
-    const gameState: GameStateStore = getContext('gameState');
+	let cannons: { id: number; side: 'left' | 'right' }[] = [];
+	let wrapper: HTMLDivElement;
+	let nextId = 0;
 
-    // Watch for changes in gameState to trigger confetti
-    $: if ($gameState.hasCurrentlyWon) {
-        fireBothConfettiInRandomOrderAndDelay();
-    }   
+	$: if ($gameState.hasCurrentlyWon) {
+		fireBoth();
+	}
 
-    const fireBothConfettiInRandomOrderAndDelay = async () => {
-        console.log('fireBothConfettiInRandomOrderAndDelay');
-        const delay = 800
-        await tick();
-        const triggerFirst = Math.random() > 0.5 ? 'left' : 'right';
-        triggerConfetti(triggerFirst);
-        await new Promise(resolve => setTimeout(resolve, delay));
-        triggerConfetti(triggerFirst === 'left' ? 'right' : 'left');
+	const fire = (side: 'left' | 'right') => {
+		// Keep at most two cannons mounted.
+		cannons = [...cannons, { id: nextId++, side }].slice(-2);
+	};
 
-    };
-
-    const triggerConfetti = (side: 'left' | 'right') => {
-        confettiActivation = [...confettiActivation, {id: currentId++, type: side}];
-        if (confettiActivation.length > 2) {
-            confettiActivation.shift();
-        }
-    }
+	const fireBoth = async () => {
+		await tick();
+		const first = Math.random() > 0.5 ? 'left' : 'right';
+		fire(first);
+		await new Promise((resolve) => setTimeout(resolve, SECOND_CANNON_DELAY));
+		fire(first === 'left' ? 'right' : 'left');
+	};
 </script>
 
-<div class="confetti-wrap" bind:this={confettiWrap}>
-    {#each confettiActivation as confetti (confetti.id)}
-        <ConfettiCannon origin={[confetti.type === 'left' ? 0 : confettiWrap.clientWidth, confettiWrap.clientHeight]} force={30} particleCount={100} />
-    {/each}
+<div class="confetti-wrap" bind:this={wrapper}>
+	{#each cannons as cannon (cannon.id)}
+		<ConfettiCannon
+			origin={[cannon.side === 'left' ? 0 : wrapper.clientWidth, wrapper.clientHeight]}
+			force={30}
+			particleCount={100}
+		/>
+	{/each}
 </div>
 
 <style>
-    .confetti-wrap {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        z-index: 500;
-        user-select: none;
-        pointer-events: none;
-    }
+	.confetti-wrap {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		z-index: 500;
+		user-select: none;
+		pointer-events: none;
+	}
 </style>

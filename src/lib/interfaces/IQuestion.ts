@@ -1,28 +1,17 @@
+/** Persists questionnaire progress and results. */
 export interface ITimestampQuestionService {
 	startQuestions(): Promise<void>;
 	saveTimestampQuestion(question: string, answer: string): Promise<void>;
-	saveQuestions(
-		data: {
-			id: string;
-			value: string
-		}[]
-	): Promise<void>;
+	saveQuestions(data: { id: string; value: string }[]): Promise<void>;
 }
 
-export interface TimestampQuestionEntryObject {
-	timestamp: number;
-	type: 'answer';
-	question: string;
-	answer: string;
-	userId: string;
-	sessionId: string;
-}
-
-export interface StartQuestionEntryObject {
-	timestamp: number;
-	type: 'start';
-	userId: string;
-	sessionId: string;
+/** Question definition before localisation, as listed in src/configs/questions.ts. */
+export interface IQuestionDefinition {
+	id: string;
+	type: 'likert' | 'select' | 'text' | 'email' | 'number';
+	required: boolean;
+	/** Option values for `select` and `likert` questions; labels come from the locale files. */
+	options?: readonly string[];
 }
 
 export interface IQuestionConfigBase {
@@ -30,26 +19,21 @@ export interface IQuestionConfigBase {
 	type: string;
 	headingText: string;
 	required: boolean;
+	/** If the participant gives this answer, the questionnaire ends immediately. */
 	preliminaryEndAnswer?: string;
 }
 
 export interface IQuestionConfigSelect extends IQuestionConfigBase {
 	type: 'select';
-	options: readonly {
-		id: string;
-		label: string;
-	}[];
+	options: readonly { id: string; label: string }[];
 	paragraphs?: readonly string[];
 }
 
 export interface IQuestionConfigLikert extends IQuestionConfigBase {
 	type: 'likert';
 	options: readonly string[];
-	label: {
-		min: string;
-		max: string;
-		avg: string;
-	}
+	/** Labels shown under the lowest, middle and highest option. */
+	label: { min: string; max: string; avg: string };
 }
 
 export interface IQuestionConfigText extends IQuestionConfigBase {
@@ -63,7 +47,11 @@ export interface IQuestionConfigInstruction extends IQuestionConfigBase {
 	confirmText: string;
 }
 
-export type IQuestion = IQuestionConfigSelect | IQuestionConfigLikert | IQuestionConfigText | IQuestionConfigInstruction;
+export type IQuestion =
+	| IQuestionConfigSelect
+	| IQuestionConfigLikert
+	| IQuestionConfigText
+	| IQuestionConfigInstruction;
 
 export type IQuestionBattery = readonly IQuestion[];
 

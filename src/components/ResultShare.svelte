@@ -12,12 +12,12 @@
 	const toCopyBase = $page.url.origin + base;
 </script>
 
-<div class="container mx-auto p-4 flex flex-col items-center w-full my-10 mb-20">
-	<h2 class="text-2xl xl:text-3xl font-bold">{$_('result.share.title')}</h2>
-	<p class="text-lg mt-4 mb-4 text-center">
+<div class="container mx-auto my-10 mb-20 flex w-full flex-col items-center p-4">
+	<h2 class="text-2xl font-bold xl:text-3xl">{$_('result.share.title')}</h2>
+	<p class="mb-4 mt-4 text-center text-lg">
 		{$_('result.share.description')}
 	</p>
-	<div class="flex gap-2 items-center w-full justify-center mt-4">
+	<div class="mt-4 flex w-full items-center justify-center gap-2">
 		<UiCopyButton {toCopy} textCopy={textCopyResult} {textCopied} />
 		<UiCopyButton toCopy={toCopyBase} textCopy={textCopyExperiment} {textCopied} />
 	</div>

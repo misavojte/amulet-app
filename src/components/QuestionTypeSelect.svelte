@@ -11,8 +11,6 @@
 	const handleOptionChange = () => {
 		dispatch('input');
 	};
-
-	console.log(question);
 </script>
 
 <Question questionText={question.headingText} isRequired={question.required}>
@@ -24,7 +22,7 @@
 					id={'option-' + option.id}
 					name={question.id}
 					value={option.id.toString()}
-					class="hidden peer"
+					class="peer hidden"
 					required
 					bind:group={value}
 					on:change={handleOptionChange}
@@ -32,7 +30,7 @@
 				/>
 				<label
 					for={'option-' + option.id}
-					class="font-semibold select-none peer block w-96 border-2 border-gray-300 rounded-lg p-4 mb-1 cursor-pointer {value ===
+					class="peer mb-1 block w-96 cursor-pointer select-none rounded-lg border-2 border-gray-300 p-4 font-semibold {value ===
 					option.id.toString()
 						? 'bg-blue-500 text-white'
 						: 'bg-white text-gray-600 hover:bg-gray-100'} 2xl:text-lg"

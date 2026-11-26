@@ -1,103 +1,57 @@
-import type { StartQuestionnaireEntryObject } from "$lib/interfaces/IQuestionAmulet";
-import type { TimestampQuestionnaireEntryObject } from "$lib";
-import { get } from "svelte/store";
-import { writeQuestionnaireScore, writeTimestampQuestionnaire } from "../../firebase";
-import type { QuestionnaireScore } from "$lib/interfaces/IQuestionAmulet";
-import type { UserStateStore } from "../../stores/UserState";
-import type { IBeliefInventoryService } from "$lib/interfaces/IBeliefInventoryService";
-import type { IThinkingStyleService } from "$lib/interfaces/IThinkingStyleService";
-import type { ITimestampQuestionAmuletService } from "$lib/interfaces/IQuestionAmulet";
+import type {
+	ITimestampQuestionAmuletService,
+	QuestionnaireScore
+} from '$lib/interfaces/IQuestionAmulet';
+import { scoreAnswers } from '$lib/scoring';
+import { get } from 'svelte/store';
+import { writeQuestionnaireScore, writeTimestampQuestionnaire } from '../../firebase';
+import type { UserStateStore } from '../../stores/UserState';
 
+/** Questionnaire that follows the game. Uses the same user and session as the game. */
 export class TimestampQuestionnaireService implements ITimestampQuestionAmuletService {
+	lastScore: QuestionnaireScore | null = null;
 
-    userState: UserStateStore;
-    beliefInventoryService: IBeliefInventoryService;
-    thinkingStyleService: IThinkingStyleService;
-    lastScore: QuestionnaireScore | null = null;
+	constructor(private userState: UserStateStore) {}
 
-    constructor (
-        userState: UserStateStore,
-        beliefInventoryService: IBeliefInventoryService,
-        thinkingStyleService: IThinkingStyleService
-    ) {
-        this.userState = userState;
-        this.beliefInventoryService = beliefInventoryService;
-        this.thinkingStyleService = thinkingStyleService;
-    }
+	private identity() {
+		const { userId, sessionId } = get(this.userState);
+		if (!userId || !sessionId) {
+			throw new Error('User ID or session ID is not set');
+		}
+		return { userId, sessionId };
+	}
 
-    async startQuestions(): Promise<void> {
-        
-        const userState = get(this.userState);
-        if (userState.userId === null || userState.sessionId === null) {
-            throw new Error("User or sessionId is null");
-        }
-        const timestampEntry: StartQuestionnaireEntryObject = {
-            timestamp: Date.now(),
-            type: 'start',
-            userId: userState.userId,
-            sessionId: userState.sessionId // TODO FIX
-        }
+	startQuestions(): Promise<void> {
+		return writeTimestampQuestionnaire({
+			timestamp: Date.now(),
+			type: 'start',
+			...this.identity()
+		});
+	}
 
-        return writeTimestampQuestionnaire(timestampEntry);
-    }
+	saveTimestampQuestion(question: string, answer: string): Promise<void> {
+		return writeTimestampQuestionnaire({
+			timestamp: Date.now(),
+			type: 'answer',
+			question,
+			answer,
+			...this.identity()
+		});
+	}
 
-    async saveTimestampQuestion(question: string, answer: string): Promise<void> {
-        const userState = get(this.userState);
-        if (userState.userId === null || userState.sessionId === null) {
-            throw new Error("User or sessionId is null");
-        }
-        const timestampEntry: TimestampQuestionnaireEntryObject = {
-            timestamp: Date.now(),
-            type: 'answer',
-            question,
-            answer,
-            userId: userState.userId,
-            sessionId: userState.sessionId // TODO FIX
-        }
+	getScore(data: { id: string; value: string }[]): QuestionnaireScore {
+		const { beliefInventory, thinkingStyle, otherAnswers } = scoreAnswers(data);
+		this.lastScore = {
+			...beliefInventory,
+			...thinkingStyle,
+			...otherAnswers,
+			...this.identity(),
+			timestamp: Date.now()
+		};
+		return this.lastScore;
+	}
 
-        
-        
-        return writeTimestampQuestionnaire(timestampEntry);
-    }
-
-    getScore(data: { id: string; value: string; }[]): QuestionnaireScore {
-        const userState = get(this.userState);
-        if (userState.userId === null || userState.sessionId === null) {
-            throw new Error("User or sessionId is null");
-        }
-
-        const metaQuestions: Record<string, string> = {};
-
-        data.forEach(({ id, value }) => {
-            const wasCapturedByBeliefInventory = this.beliefInventoryService.saveBeliefInventory(id, value);
-            const wasCapturedByThinkingStyle = this.thinkingStyleService.saveThinkingStyle(id, value);
-            if (!wasCapturedByBeliefInventory && !wasCapturedByThinkingStyle) {
-                // log to meta questions
-                metaQuestions[id] = value;
-            }
-        });
-
-        const beliefInventory = this.beliefInventoryService.getBeliefInventory(userState.sessionId);
-        const thinkingStyle = this.thinkingStyleService.getThinkingStyle(userState.sessionId);
-        const questionnaireScore: QuestionnaireScore = {
-            ...beliefInventory,
-            ...thinkingStyle,
-            ...metaQuestions,
-            userId: userState.userId,
-            sessionId: userState.sessionId,
-            timestamp: Date.now()
-        }
-        this.lastScore = questionnaireScore;
-        return questionnaireScore;
-    }
-
-    async saveQuestions(data: 
-        {
-            id: string;
-            value: string;
-        }[]
-    ): Promise<void> {
-        const questionnaireScore = this.getScore(data);
-        return writeQuestionnaireScore(questionnaireScore);
-    }
+	async saveQuestions(data: { id: string; value: string }[]): Promise<void> {
+		await writeQuestionnaireScore(this.getScore(data));
+	}
 }

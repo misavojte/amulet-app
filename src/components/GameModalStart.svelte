@@ -17,26 +17,26 @@
 	<h1 class="text-center text-2xl font-bold">
 		{$_('app.title')}
 	</h1>
-	<ol class="text-center max-w-sm mx-auto text-lg">
-		<li class="border-b-neutral-300 border-t-neutral-300 p-2 border-solid border-b border-t">
+	<ol class="mx-auto max-w-sm text-center text-lg">
+		<li class="border-b border-t border-solid border-b-neutral-300 border-t-neutral-300 p-2">
 			{$_('rules.1')}
 		</li>
-		<li class="border-b-neutral-300 p-2 border-solid border-b">
+		<li class="border-b border-solid border-b-neutral-300 p-2">
 			{$_({
 				id: 'rules.2',
 				values: { score: $gameState.config.scoreOnWin }
 			})}
 		</li>
-		<li class="border-b-neutral-300 p-2 border-solid border-b">
+		<li class="border-b border-solid border-b-neutral-300 p-2">
 			{$_({
 				id: 'rules.3',
 				values: { rounds: $gameState.config.numberOfRounds }
 			})}
 		</li>
-		<li class="border-b-neutral-300 p-2 border-solid border-b">
+		<li class="border-b border-solid border-b-neutral-300 p-2">
 			{$_('rules.4')}
 		</li>
-		<li class="border-b-neutral-300 p-2 border-solid border-b">
+		<li class="border-b border-solid border-b-neutral-300 p-2">
 			{#if $gameState.config.priceOfAmulet === 0}
 				{$_('rules.5Free')}
 			{:else}

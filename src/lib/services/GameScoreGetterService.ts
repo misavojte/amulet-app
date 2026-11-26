@@ -1,75 +1,42 @@
-import type { IGameScoreGetterService } from "$lib/interfaces/IGameScoreGetterService";
-import { getGameScores } from "../../firebase";
-import type { GameStateStore } from "../../stores/GameState";
-import { get } from "svelte/store";
+import type { IGameScoreGetterService } from '$lib/interfaces/IGameScoreGetterService';
+import type { GameScoreResult } from '$lib/interfaces/ITimestampGameService';
+import { get } from 'svelte/store';
+import { getGameScores } from '../../firebase';
+import type { GameStateStore } from '../../stores/GameState';
 
-export const getGameScoreServiceFn = async () => {
-        const entries = await getGameScores();
-
-        const averageScore = entries.length > 0 ? entries.reduce((acc, entry) => acc + entry.score, 0) / entries.length : 0;
-        const bestScore = entries.length > 0 ? Math.max(...entries.map(entry => entry.score)) : 0;
-
-        return { averageScore, bestScore };
+/** Average and best final score over all stored games. */
+const getStoredGameScores = async (): Promise<GameScoreResult> => {
+	const scores = (await getGameScores()).map((entry) => entry.score);
+	if (scores.length === 0) return { averageScore: 0, bestScore: 0 };
+	return {
+		averageScore: scores.reduce((sum, score) => sum + score, 0) / scores.length,
+		bestScore: Math.max(...scores)
+	};
 };
 
-export const parseInt = (value: string) => {
-		const parsed = Number.parseInt(value);
-		if (Number.isNaN(parsed)) {
-			throw new Error('Invalid score data');
-		}
-		return parsed;
-};
-
+/** Reads the participant's score from the running game. */
 export class GameScoreGetterServiceStore implements IGameScoreGetterService {
+	constructor(private gameState: GameStateStore) {}
 
-    gameState: GameStateStore;
-
-    constructor(gameState: GameStateStore) {
-        this.gameState = gameState;
-    }
-
-    getUserScore = () => {
-        const gameStateValue = get(this.gameState);
-		if (!gameStateValue) {
-			throw new Error('Game state is not set');
-		}
-		return gameStateValue.score;
-    }
-
-    getGameScores = getGameScoreServiceFn;
+	getUserScore = () => get(this.gameState).score;
+	getGameScores = getStoredGameScores;
 }
 
+/** Reads the participant's score from the `s` query parameter of the results page. */
 export class GameScoreGetterServiceUrl implements IGameScoreGetterService {
-
-    getUserScore = () => {
-        if (!window) {
-            throw new Error('Window object is not available');
-        }
-        // get URLSearchParams from the current page URL
-        const urlSearchParams = new URLSearchParams(window.location.search);
-		const urlSearchParamEntries = {
-			...Object.fromEntries(urlSearchParams.entries())
-		};
-		// 1. s is 'game score'
-		const USER_SCORE_LABEL = 's';
-		// if does not contain USER_SCORE_LABEL key from the score, throw an error
-		if (!Object.keys(urlSearchParamEntries).includes(USER_SCORE_LABEL)) {
+	getUserScore = () => {
+		const value = new URLSearchParams(window.location.search).get('s');
+		const score = value === null ? NaN : Number.parseInt(value, 10);
+		if (Number.isNaN(score)) {
 			throw new Error('Invalid score data');
 		}
-
-		return parseInt(urlSearchParamEntries.s);
-    }
-
-    getGameScores = getGameScoreServiceFn;
+		return score;
+	};
+	getGameScores = getStoredGameScores;
 }
 
+/** Fixed values for /mock/score. */
 export class GameScoreGetterServiceMock implements IGameScoreGetterService {
-
-    getUserScore = () => {
-        return 100;
-    }
-
-    getGameScores = async () => {
-        return { averageScore: 40, bestScore: 300 };
-    }
+	getUserScore = () => 100;
+	getGameScores = async () => ({ averageScore: 40, bestScore: 300 });
 }

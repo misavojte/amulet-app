@@ -15,9 +15,9 @@
 	}
 </script>
 
-<div class="container mx-auto p-4 flex flex-col items-center w-full my-10">
-	<h2 class="text-2xl xl:text-3xl font-bold">{$_('result.s.title')}</h2>
-	<p class="text-lg mt-4 mb-4 text-center">
+<div class="container mx-auto my-10 flex w-full flex-col items-center p-4">
+	<h2 class="text-2xl font-bold xl:text-3xl">{$_('result.s.title')}</h2>
+	<p class="mb-4 mt-4 text-center text-lg">
 		{$_({
 			id: 'result.s.description',
 			values: { score }

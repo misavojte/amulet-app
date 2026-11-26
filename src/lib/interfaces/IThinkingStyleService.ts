@@ -1,17 +1,21 @@
+export type ThinkingStyleSubscale =
+	| 'activelyOpenMindedThinking'
+	| 'closeMindedThinking'
+	| 'preferenceForIntuitiveThinking'
+	| 'preferenceForRationalThinking';
+
 export interface IThinkingStyleService {
-    saveThinkingStyle(id: string, value: string): boolean;
-    getThinkingStyle(sessionId: string): ThinkingStyleResult;
+	/** Records one answer. Returns false if the item is not part of the thinking-style scale. */
+	saveThinkingStyle(id: string, value: string): boolean;
+	getThinkingStyle(): ThinkingStyleResult;
 }
 
-export interface ThinkingStyleElligibleQuestionnaireQuestion {
-    questionId: string;
-    subscale: 'activelyOpenMindedThinking' | 'closeMindedThinking' | 'preferenceForIntuitiveThinking' | 'preferenceForRationalThinking';
-    isReversed: boolean;
+/** Scoring definition of one thinking-style item. */
+export interface ThinkingStyleItem {
+	questionId: string;
+	subscale: ThinkingStyleSubscale;
+	isReversed: boolean;
 }
 
-export interface ThinkingStyleResult {
-    activelyOpenMindedThinking: number;
-    closeMindedThinking: number;
-    preferenceForIntuitiveThinking: number;
-    preferenceForRationalThinking: number;
-}
+/** Unweighted sums per subscale. */
+export type ThinkingStyleResult = Record<ThinkingStyleSubscale, number>;

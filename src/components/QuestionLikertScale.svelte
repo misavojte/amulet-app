@@ -17,23 +17,23 @@
 </script>
 
 <Question questionText={question.headingText}>
-	<div class="flex justify-center flex-col w-full">
-		<ul class="flex gap-2 justify-center relative w-fit mx-auto">
+	<div class="flex w-full flex-col justify-center">
+		<ul class="relative mx-auto flex w-fit justify-center gap-2">
 			{#each question.options as option}
-				<li class="w-16 h-16 shrink aspect-square">
+				<li class="aspect-square h-16 w-16 shrink">
 					<input
 						type="radio"
 						id={question.id + '_' + option}
 						name={question.id + '_' + option}
 						value={option}
-						class="hidden peer"
+						class="peer hidden"
 						required={question.required}
 						bind:group={value}
 						on:change={handleOptionChange}
 					/>
 					<label
 						for={question.id + '_' + option}
-						class="select-none peer w-full flex items-center justify-center border-2 border-gray-300 rounded-lg p-4 mb-4 cursor-pointer {value ===
+						class="peer mb-4 flex w-full cursor-pointer select-none items-center justify-center rounded-lg border-2 border-gray-300 p-4 {value ===
 						option
 							? 'bg-blue-500 text-white'
 							: 'bg-white hover:bg-neutral-100'} text-xl"
@@ -43,18 +43,18 @@
 				</li>
 			{/each}
 			<div
-				class="flex gap-4 justify-between mx-auto w-full text-neutral-500 font-thin text-md absolute -bottom-14"
+				class="text-md absolute -bottom-14 mx-auto flex w-full justify-between gap-4 font-thin text-neutral-500"
 				style="max-width: {labelContainerMaxWidth};"
 			>
-				<div class="text-left text-wrap xl:text-lg min-w-min leading-none xl:leading-none">
+				<div class="min-w-min text-wrap text-left leading-none xl:text-lg xl:leading-none">
 					{question.label.min}
 				</div>
 				{#if question.options.length > 3}
-					<div class="text-center text-wrap leading-none xl:leading-none xl:text-lg min-w-min">
+					<div class="min-w-min text-wrap text-center leading-none xl:text-lg xl:leading-none">
 						{question.label.avg}
 					</div>
 				{/if}
-				<div class="text-right text-wrap leading-none xl:leading-none xl:text-lg min-w-min">
+				<div class="min-w-min text-wrap text-right leading-none xl:text-lg xl:leading-none">
 					{question.label.max}
 				</div>
 			</div>

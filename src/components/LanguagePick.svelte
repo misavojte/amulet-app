@@ -20,7 +20,7 @@
 	{#each locales as { code, name, flag, text }}
 		<button class="locale-select" on:click={() => changeLocale(code)}>
 			<img
-				class="bg-slate-300 aspect-square w-12 h-12 rounded-full object-cover object-center"
+				class="aspect-square h-12 w-12 rounded-full bg-slate-300 object-cover object-center"
 				width="50"
 				height="50"
 				src={`${base}/flags/${flag}`}

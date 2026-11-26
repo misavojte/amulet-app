@@ -16,7 +16,7 @@
 <Question questionText={question.headingText}>
 	<form class="flex flex-col gap-8">
 		{#if question.paragraphs.length > 0}
-			<ul class="text-neutral-700 w-full flex flex-col gap-4 overflow-auto max-w-screen-md mx-auto">
+			<ul class="mx-auto flex w-full max-w-screen-md flex-col gap-4 overflow-auto text-neutral-700">
 				{#each question.paragraphs as paragraph}
 					<li>{paragraph}</li>
 				{/each}
@@ -28,13 +28,13 @@
 			name={question.id}
 			required
 			class="hidden"
-			bind:checked={value}
+			checked={value === 'true'}
 		/>
 		<button
 			on:click|preventDefault={handleClick}
-			class="{value
+			class="{value === 'true'
 				? 'bg-blue-500'
-				: 'bg-neutral-300 hover:bg-neutral-400'} text-white font-bold rounded-md p-4 cursor-pointer w-fit mx-auto transition-colors"
+				: 'bg-neutral-300 hover:bg-neutral-400'} mx-auto w-fit cursor-pointer rounded-md p-4 font-bold text-white transition-colors"
 			>{question.confirmText}</button
 		>
 	</form>

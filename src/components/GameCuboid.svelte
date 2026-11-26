@@ -18,11 +18,11 @@
 
 	export let zRotation: number = 0;
 
-	export let xRotaionOfParent: number = 0;
-	export let zRotaionOfParent: number = 0;
+	export let xRotationOfParent: number = 0;
+	export let zRotationOfParent: number = 0;
 
-	let xRotationCompensation = -1 * xRotaionOfParent;
-	let zRotationCompensation = -1 * zRotaionOfParent - zRotation;
+	let xRotationCompensation = -1 * xRotationOfParent;
+	let zRotationCompensation = -1 * zRotationOfParent - zRotation;
 	import { createEventDispatcher } from 'svelte';
 	import { tick } from 'svelte';
 	import Coin from './GameCoin.svelte';
@@ -56,7 +56,8 @@
 		if (openTop) {
 			return;
 		}
-		dispatch('openTopEvent', { id }); // will block interaction until next round
+		// The parent decides the outcome and blocks interaction until the next round.
+		dispatch('openTopEvent', { id });
 		openTop = !openTop;
 		await tick();
 		if ($gameState.hasCurrentlyWon) {
@@ -65,6 +66,7 @@
 	};
 </script>
 
+<!-- svelte-ignore a11y-click-events-have-key-events a11y-no-static-element-interactions -->
 <div
 	class="box"
 	style="{cssVarStyles};transition-delay:{delay}ms"
@@ -189,7 +191,7 @@
 		width: 100%;
 		height: 100%;
 		background: var(--topColorB);
-		transform: translateZ(-1px); /* Slight adjustment to create 3D effect */
+		transform: translateZ(-1px); /* inner side of the lid */
 	}
 
 	.content {
@@ -199,7 +201,6 @@
 		left: 0;
 		width: 100%;
 		height: 100%;
-		/* transformation in style tag */
 		justify-content: center;
 		align-items: center;
 		font-size: 2rem;

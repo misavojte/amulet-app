@@ -1,9 +1,17 @@
-<script>
+<script lang="ts">
 	import { Bar } from 'svelte-chartjs';
+	import {
+		Chart,
+		Title,
+		Tooltip,
+		Legend,
+		BarElement,
+		CategoryScale,
+		LinearScale,
+		type ChartData
+	} from 'chart.js';
 
-	export let data;
-
-	import { Chart, Title, Tooltip, Legend, BarElement, CategoryScale, LinearScale } from 'chart.js';
+	export let data: ChartData<'bar', number[], string>;
 
 	Chart.register(Title, Tooltip, Legend, BarElement, CategoryScale, LinearScale);
 </script>
@@ -14,30 +22,11 @@
 		responsive: true,
 		aspectRatio: 4 / 3,
 		plugins: {
-			legend: {
-				labels: {
-					font: {
-						size: 16
-					}
-				}
-			}
+			legend: { labels: { font: { size: 16 } } }
 		},
 		scales: {
-			x: {
-				ticks: {
-					font: {
-						size: 14 // Change this to your desired font size for x-axis
-					}
-				}
-			},
-			y: {
-				min: 0,
-				ticks: {
-					font: {
-						size: 14 // Change this to your desired font size for y-axis
-					}
-				}
-			}
+			x: { ticks: { font: { size: 14 } } },
+			y: { min: 0, ticks: { font: { size: 14 } } }
 		}
 	}}
 />

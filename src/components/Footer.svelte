@@ -4,10 +4,10 @@
 </script>
 
 <footer>
-	<p class="text-sm text-neutral-600 leading-4">
+	<p class="text-sm leading-4 text-neutral-600">
 		{$_('footer.text')}
 		<a
-			class="decoration-dotted text-neutral-500 hover:text-neutral-700
+			class="text-neutral-500 decoration-dotted hover:text-neutral-700
 		
 		"
 			href="mailto:marketa@muczkova.com"

@@ -25,10 +25,10 @@
 </script>
 
 <div
-	class="flex absolute top-0 left-0 flex-col items-center justify-center w-screen h-screen overflow-hidden z-10 bg-white"
+	class="absolute left-0 top-0 z-10 flex h-screen w-screen flex-col items-center justify-center overflow-hidden bg-white"
 >
 	{#if errorMessage.length > 0}
-		<UiError message={errorMessage.join('< br />')} />
+		<UiError message={errorMessage.join(' ')} />
 	{:else}
 		<GameFrame {timestampService} {gameState} on:gameCompleteEnd />
 	{/if}

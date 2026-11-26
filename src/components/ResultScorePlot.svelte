@@ -38,7 +38,7 @@
 	};
 </script>
 
-<div class="w-full h-full flex items-center justify-center">
+<div class="flex h-full w-full items-center justify-center">
 	{#if browser}
 		{#await getData()}
 			<UiLoader />

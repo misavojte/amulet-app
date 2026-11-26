@@ -7,7 +7,7 @@
 
 <div class="perspective">
 	<CounterHolder />
-	<div class="chest-postions">
+	<div class="chest-positions">
 		<Cuboid
 			on:openTopEvent
 			xLength={250}
@@ -20,7 +20,7 @@
 			sideDColor="#cd8606"
 			topColor="repeating-linear-gradient(to top,#f6ba52,#f6ba52 10px,#ffd180 10px,#ffd180 20px);"
 			topColorB="#dbaa54"
-			xRotaionOfParent={30}
+			xRotationOfParent={30}
 			zRotation={15}
 			inDelay={0}
 			id={1}
@@ -40,7 +40,7 @@
 			sideDColor="#b97a00"
 			topColor="repeating-linear-gradient(to top,#f6ba52,#f6ba52 10px,#ffd180 10px,#ffd180 20px);"
 			topColorB="#edad3c"
-			xRotaionOfParent={30}
+			xRotationOfParent={30}
 			zRotation={-10}
 			inDelay={0}
 			id={2}
@@ -54,7 +54,6 @@
 	.perspective {
 		transform: perspective(100vh) rotateX(25deg) translateY(-5%);
 		transform-style: preserve-3d;
-		/* font-family: 'Parisienne', sans-serif; */
 		color: #483d41 !important;
 		position: absolute;
 		width: 100%;
@@ -66,7 +65,7 @@
 		min-width: 1200px;
 	}
 
-	.chest-postions {
+	.chest-positions {
 		display: flex;
 		justify-content: space-around;
 		padding: 6rem;
@@ -147,7 +146,7 @@
 			transform: scale(0.8) perspective(calc(100vh * 1.2)) rotateX(25deg) translateY(-5%);
 			height: calc(100vh * 1.2);
 		}
-		.chest-postions {
+		.chest-positions {
 			padding: 3rem;
 		}
 	}
@@ -157,7 +156,7 @@
 			transform: scale(0.6) perspective(calc(100vh * 1.666)) rotateX(25deg) translateY(-5%);
 			height: calc(100vh * 1.666);
 		}
-		.chest-postions {
+		.chest-positions {
 			padding: 2rem;
 		}
 	}
