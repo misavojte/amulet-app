@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"description": "Web experiment combining a treasure-hunt game with an optional amulet, followed by questionnaires on thinking style and magical beliefs.",
 	"license": "MIT",
-	"author": "Michaela Vojtechovska",
+	"author": "Michaela Vojtechovska, Markéta Muczková",
 	"private": true,
 	"type": "module",
 	"scripts": {

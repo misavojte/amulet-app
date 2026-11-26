@@ -184,7 +184,7 @@ src/
 
 ## License
 
-The source code is released under the [MIT License](LICENSE) © Michaela Vojtechovska.
+The source code is released under the [MIT License](LICENSE) © Michaela Vojtechovska and Markéta Muczková.
 
 The questionnaire items and the university logo are not covered by this license. See
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for their sources.
